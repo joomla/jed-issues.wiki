@@ -36,7 +36,7 @@ Most common naming errors:
 
 ### Final Check Up
 
-1. **Download Link**. It must go directly to the extension (No list of extensions or home page of the site).
+1. **Download Link**. It must go directly to the extension (No list of extensions or home page of the site. Required Login is OK).
 2. **Extension Description**. Does it sound right? Rings any bell... in case of any doubt, just in case ask another team member.
 3. **Paid Extensions**. Check the license. GPL? Or, a modified version? Does it sound right? Rings any bell...
 
