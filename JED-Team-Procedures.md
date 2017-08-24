@@ -24,10 +24,27 @@ _Follow these procedures strictly. If you have any suggestion, please contact th
 
 ### Extension Name Review
 
-The extension name must comply the [JED Naming Conventions]http://extensions.joomla.org/support/knowledgebase/item/extension-names.
+The extension name must comply the [JED Naming Conventions](http://extensions.joomla.org/support/knowledgebase/item/extension-names).
 
 Most common naming errors:
 
-1. **Install name of your extension doesn't match**. *We must manually check the name in the XML manifest...*
-2. **Reserved words**. the extension name includes the reserved words "plugin2, "module" or "mod_".
-3. **Use of Joomla**. “{Extension Name} for Joomla”
+1. **Install name of your extension doesn't match**. *We must manually check the name in the XML manifest.*
+2. **plugin name**. “{Type} - {Extension Name}”
+3. **Reserved words**. the extension name includes the reserved words "plugin2, "module" or "mod_".
+4. **Use of Joomla**. “{Extension Name} for Joomla”
+5. **extension specific names - Parent - Naming Conversion**. “{Extension Name} for {Parent Extension}”
+
+### Final Check Up
+
+1. **Download Link**. It must go directly to the extension (No list of extensions or home page of the site).
+2. **Extension Description**. Does it sound right? Rings any bell... in case of any doubt, just in case ask another team member.
+3. **Paid Extensions**. Check the license. GPL? Or, a modified version? Does it sound right? Rings any bell...
+
+### Communicate the result
+
+1. Extension / Email
+2. Pending / Approved
+3. Pending / Waiting for response and Reason
+3. Pending / Reject (Severe Errors or Misconduct)
+
+
