@@ -12,7 +12,7 @@ _Follow these procedures strictly. If you have any suggestion, please contact th
 
 ## Extensions Review
 
-1. Search for the extension name
+1. Search for the extension name (If it doesn't there, click on *Clear filters* ... don't ask why)
 2. Download the extension
 3. Check the extension with the [JED Checker](https://extensions.joomla.org/extension/jedchecker/)
 
