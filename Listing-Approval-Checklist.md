@@ -6,8 +6,9 @@
 > 2. Filter Published = Published
 > 3. Filter Approved = Pending (don't ask why)
 > 4. Sort by Date added desc
-> 6. Copy-paste the list of extension names to process
-> 7. Search for the extension name (If it doesn't there, click on *Clear filters* ... don't ask why)
+> 5. Copy-paste the list of extension names to process
+> 6. Search for the extension name (If it doesn't there, click on *Clear filters* ... don't ask why)
+> 7. Visit the extension and follow the checklist
 
 In the Info Tab:
 
