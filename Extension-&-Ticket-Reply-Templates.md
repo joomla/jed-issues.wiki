@@ -55,3 +55,196 @@ When you’ve finished your changes and have uploaded an amended zip file to you
 Kind Regards,
  
 [Your Name]
+
+## JED Checker Issues
+
+### JED Checker Errors
+
+Hi,
+
+Your extension has been flagged with [XXX] errors. Please correct these issues and upload an amended zip file to your listing. The JED checker can be used to identify which files have issues - http://extensions.joomla.org/extension/jedchecker
+
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+
+### Update Server Requirement
+
+Hi,
+
+Extensions uploaded to JED after 10th January 2017 are required to implement the Joomla! Update System as detailed in this documentation page: https://extensions.joomla.org/support/knowledgebase/item/joomla-update-system-requirement
+
+Please make the necessary changes to your extension and upload an amended zip file to your listing. Also, please ensure that you have checked the ‘Joomla! Update System’ checkbox on the edit page of your listing.
+
+When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+### Error Reporting Issues
+
+Hi,
+
+Please remove any use of error_reporting(0) from your files, use of this is discouraged because Joomla! provides an error_reporting option in the Global Configuration.
+
+When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+## Extension Manifest/ZIP Issues
+
+### Install Name Doesn’t Match Listing Name
+
+Hi,
+
+The install name of your extension doesn't match the listing name. Please update the name in your XML/language files or request for the listing name to be changed.
+
+When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
+
+Kind Regards,
+
+[Your Name]
+
+### Zip File Not Found
+
+Hi,
+
+The zip file of your extension didn’t seem to upload correctly; please reupload it to this listing.
+
+When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+### Hidden Files (__MACOSX folders or .DS_Store files)
+
+Hi,
+
+The zip file of your extension includes some hidden files/folders (e.g.__MACOSX folders or .DS_Store files), that can cause issues on some hosting providers. Please remove all occurrences of these files/folders and upload an amended zip file to your listing.
+
+When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+## Download Link Issues
+
+Hi,
+
+Please update the download link so that it goes directly to the page with the download or the zip file.
+
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+## Backlinks
+
+Hi,
+
+Your extension contains backlinks that are not in line with the JED TOS. Extensions listed on the JED are permitted to insert backlinks to the developer's distribution site, which will render in the HTML output of the extension. The JED has specific rules regarding backlinks:
+
+- Users must be able to remove the backlink (by editing the code)
+- Base64 or any other method to obfuscate the backlink is not permitted
+- No more than one backlink can be inserted
+- The backlink can only point to the developer's distribution site
+See this page for more information. http://extensions.joomla.org/support/knowledgebase/item/backlinks
+
+Please make the necessary amendments to your files and then upload an amended zip file to your listing. When you've done this, open a ticket under "New Listing Support" and ask for it to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+## Paid Listing without License Link
+
+Hi,
+
+You have listed your extension as paid but have not added a link to the license page on your website. This is required as discussed in the JED TOS.
+
+Please update the link and then open a ticket under "New Listing Support" and ask for it to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+## Licensing Issues
+
+Hi,
+
+An issue has been found with the licensing of your extension.
+
+Every listing must comply with the current GPL License that Joomla! is distributed as. Currently, Joomla! is distributed using GPL v2. Other licenses are compatible with the GPL v2, and those are acceptable as well. Additionally, the JED does not allow "additional restrictions" on top of the GPL. For example, you cannot limit the usage of your extension to a limited number of domains. You may, however, sell "support" based on a limited number of domains.
+
+Please make the necessary amendments to ensure that your extension complies with the above restrictions. Also ensure that you have updated the relevant pages on your website, including the extension page and licensing page to reflect the changes that you have made.
+
+When you have finished your changes, please upload an amended zip file to your listing and then open a ticket under "New Listing Support" and ask for your extension to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+## Extension Listed on VEL
+
+Hi,
+
+As your extension has been listed in the VEL, we require the VEL resolved link before your extension can be republished.
+
+Please, provide us with the VEL resolved link.
+
+Kind Regards,
+
+[Your Name]
+
+## Broken Links
+
+Hi,
+
+Your extension has been unpublished because we have found that one or more of your links on your listing is not functioning. Please correct this link so that it goes to the right URL.
+
+When you have done this, please reply to this ticket, and we will check it again for you.
+
+Kind Regards,
+
+[Your Name]
+
+## Promoting Pro Version
+
+Hi,
+
+Your extension’s description promotes the Pro version of your extension - this is against the JED rules. Please amend your description and remove any mentions of the Pro version.
+
+When you have done this, please open a support ticket under “New Listing Support” and ask for it to be checked again.
+
+Kind Regards,
+
+[Your Name]
+
+## Misdirected Support Request
+
+Hi,
+
+This ticket system is for developers of extensions listed on JED - we are unable to provide support for your issue. For support questions about how to use an extension, please contact the developer directly via their website.
+
+Kind Regards,
+
+[Your Name]
+
+## Ticket Detail is Poor
+
+Hi,
+
+Your ticket does not include enough information for us to be able to look into your issue. If you still have an issue, please open a new ticket and include as much information as possible, including the name of the extension and issue details.
+
+Kind Regards,
+
+[Your Name]
