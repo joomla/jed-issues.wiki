@@ -7,6 +7,7 @@ Your extension has been flagged with [XXX] errors. Please correct these issues a
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Error Reporting Issues
@@ -18,6 +19,7 @@ Please remove any use of error_reporting(0) from your files, use of this is disc
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Install Name Doesn’t Match Listing Name
@@ -29,6 +31,7 @@ The install name of your extension doesn't match the listing name. Please update
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
 
 Kind Regards,
+
 [Your Name]
 
 ## Download Link Issues
@@ -40,6 +43,7 @@ Please update the download link so that it goes directly to the page with the do
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Zip File Not Found
@@ -51,6 +55,7 @@ The zip file of your extension didn’t seem to upload correctly; please reuploa
 When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Extension Specific Names
@@ -66,6 +71,7 @@ Also, please double check that you have checked the checkbox titled ‘Ext. Spec
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
 
 Kind Regards,
+
 [Your Name]
 
 ## Hidden Files (__MACOSX folders or .DS_Store files)
@@ -77,6 +83,7 @@ The zip file of your extension includes some hidden files/folders (e.g.__MACOSX 
 When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Use of the Word Joomla! 
@@ -92,6 +99,7 @@ Alternatively, if you wish to use the word Joomla! in any other form, please see
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
 
 Kind Regards,
+
 [Your Name]
 
 ## Naming of Plugins
@@ -102,7 +110,8 @@ The install name of your plugin does not comply with the JED naming conventions 
 
 When you’ve finished your changes and have uploaded an amended zip file to your listing, please open a ticket under “New Listing Support” and ask for it to be checked again.
  
-Kind Regards, 
+Kind Regards,
+ 
 [Your Name]
 
 
@@ -116,7 +125,8 @@ Please make the necessary changes to your extension and upload an amended zip fi
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be checked again.
 
-Kind Regards, 
+Kind Regards,
+ 
 [Your Name]
 
 
@@ -136,6 +146,7 @@ See this page for more information. http://extensions.joomla.org/support/knowled
 Please make the necessary amendments to your files and then upload an amended zip file to your listing. When you've done this, open a ticket under "New Listing Support" and ask for it to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Paid Listing without License Link
@@ -147,6 +158,7 @@ You have listed your extension as paid but have not added a link to the license 
 Please update the link and then open a ticket under "New Listing Support" and ask for it to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Licensing Issues
@@ -162,6 +174,7 @@ Please make the necessary amendments to ensure that your extension complies with
 When you have finished your changes, please upload an amended zip file to your listing and then open a ticket under "New Listing Support" and ask for your extension to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Extension Listed on VEL
@@ -173,6 +186,7 @@ As your extension has been listed in the VEL, we require the VEL resolved link b
 Please, provide us with the VEL resolved link. 
 
 Kind Regards,
+
 [Your Name]
 
 
@@ -185,6 +199,7 @@ Your extension has been unpublished because we have found that one or more of yo
 When you have done this, please reply to this ticket, and we will check it again for you.
 
 Kind Regards,
+
 [Your Name]
 
 ## Promoting Pro Version
@@ -196,6 +211,7 @@ Your extension’s description promotes the Pro version of your extension - this
 When you have done this, please open a support ticket under “New Listing Support” and ask for it to be checked again.
 
 Kind Regards,
+
 [Your Name]
 
 ## Misdirected Support Request
@@ -205,6 +221,7 @@ Hi,
 This ticket system is for developers of extensions listed on JED - we are unable to provide support for your issue. For support questions about how to use an extension, please contact the developer directly via their website.
 
 Kind Regards,
+
 [Your Name]
 
 ## Ticket Detail is Poor
@@ -214,4 +231,5 @@ Hi,
 Your ticket does not include enough information for us to be able to look into your issue. If you still have an issue, please open a new ticket and include as much information as possible, including the name of the extension and issue details.
 
 Kind Regards,
+
 [Your Name]
