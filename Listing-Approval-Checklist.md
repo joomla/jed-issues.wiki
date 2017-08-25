@@ -1,46 +1,59 @@
-## New Extensions Review
+Info Tab Checklist:
 
-1. Access Content / Extensions
-2. Filter Published = Published
-3. Filter Approved = Pending (don't ask why)
-4. Sort by Date added desc
-5. Copy-paste the list of extension names to process
+Check that the title doesn’t include any words that are not permitted. Examples include:
+Joomla (only permitted in the form “{Extension Name} for Joomla”, unless explicit permission has been granted by Open Source Matters via the Joomla! Trademark & Licensing Working Group)
+Component
+Module
+Plugin
+Extension
+Free
+Language strings
+Version numbers
+Offensive words
+A title that is more like a description than a title
+Registered Third-Party Trademarks
 
-## Extensions Review
+If the listing is for an extension-specific extension, check that the name is in the form “{Extension Name} for {Parent Extension}” (if not, the error code is NM2)
 
-1. Search for the extension name (If it doesn't there, click on *Clear filters* ... don't ask why)
-2. Download the extension
-3. Check the extension with the [JED Checker](https://extensions.joomla.org/extension/jedchecker/)
+Check alias matches the listing title
 
-### Analysis of JED Checker Output
+Check that the download link goes directly to the download or a page on the developer’s website with the download or add to cart button (it should not link to a list of extensions)
+Select the ‘Requires Registration to Download’ option if the extension is listed as free and the download cannot be started without registering an account
 
-1. If there are errors, they must be reported to the user
-2. Exception: "Rule encoding - Base64 or other types of encoding in the files" warnings on Controllers, OK. Otherwise, check the code.
-3. Exception: "Rule PH2", warnings on 3rd party Libraries are OK
+Check that an appropriate category has been selected
 
-### Extension Name Review
+Content Tab Checklist:
 
-The extension name must comply the [JED Naming Conventions](http://extensions.joomla.org/support/knowledgebase/item/extension-names).
+Check for anything that is not permitted in descriptions, such as:
+Offensive words
+Bribery
+Rewards in exchange for reviews
+Promoting a Pro version of the extension
 
-Most common naming errors:
+Pricing Tab Checklist:
 
-1. **Install name of your extension doesn't match**. *We must manually check the name in the XML manifest.*
-2. **plugin name**. “{Type} - {Extension Name}”
-3. **Reserved words**. the extension name includes the reserved words "plugin2, "module" or "mod_".
-4. **Use of Joomla**. “{Extension Name} for Joomla”
-5. **extension specific names - Parent - Naming Conversion**. “{Extension Name} for {Parent Extension}”
+Check that both of the Download Type boxes are the same (i.e. both free, or both paid)
 
-### Final Check Up
+If the extension is listed as Free:
+Check that the developer’s website doesn’t have any ‘Pricing’ or ‘Subscription’ pages (often found with chat extensions). If an extension requires payment to function, it must be listed as Paid.
+A ‘tweet to download’ button or similar is classed as a payment
 
-1. **Download Link**. It must go directly to the extension (No list of extensions or home page of the site. Required Login is OK).
-2. **Extension Description**. Does it sound right? Rings any bell... in case of any doubt, just in case ask another team member.
-3. **Paid Extensions**. Check the license. GPL? Or, a modified version? Does it sound right? Rings any bell...
+If the extension is listed as Paid:
+Check that the Documentation, Support and License links have been filled in on the Info Tab (if not, this is error code LC2)
 
-### Communicate the result
+JED Checker:
+It’s recommended to use the latest version of the JED Checker on a test environment. You can download the latest release of JED Checker here: http://extensions.joomla.org/extension/jedchecker 
 
-1. Extension / Email
-2. Pending / Approved
-3. Pending / Waiting for response and Reason
-3. Pending / Reject (Severe Errors or Misconduct)
+Download the extension using the blue Download button at the bottom of the Info Tab
 
+Run the downloaded file through the JED checker
+If all sections come back as green, yellow or blue, then the file has passed the tests.
+If any sections come back as red, then the file has failed. (note that third-party library files do not need to comply with the JED rules, apart from their licensing)
 
+Check that the install name matches the listing name exactly (you will need to find the XML file, or en-GB ini file to find the value of any language strings)
+A plugin install name should have the form: “{Type} - {Extension Name}”
+An extension-specific extension install name should have the form: “{Extension Name} for {Parent Extension}”
+
+If any issues are found, notify the developer of them by sending a message via the Email Tab. If possible, use one of the template replies: https://docs.google.com/a/extensions.joomla.org/document/d/1UYCWUwxNeOc7QnKJOheCtjhoCRum0NFZNl7J8W5wTT0/edit?usp=sharing 
+
+Otherwise, publish the extension!
