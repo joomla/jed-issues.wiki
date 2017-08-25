@@ -1,5 +1,14 @@
 ## Extension Name Checklist
 
+> Procedure: New Extensions Review
+> 
+> 1. Access Content / Extensions
+> 2. Filter Published = Published
+> 3. Filter Approved = Pending (don't ask why)
+> 4. Sort by Date added desc
+> 6. Copy-paste the list of extension names to process
+> 7. Search for the extension name (If it doesn't there, click on *Clear filters* ... don't ask why)
+
 In the Info Tab:
 
 1. Check that the title _doesn't include any words that are not permitted_. Examples include:
