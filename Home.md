@@ -6,3 +6,9 @@ _Follow these checklists and procedures strictly. They are proven to check all r
 
 * [JED Listing Approval Checklist](https://github.com/joomla/jed-issues/wiki/Listing-Approval-Checklist)
 * [Extension & Ticket Reply Templates](https://github.com/joomla/jed-issues/wiki/Extension-&-Ticket-Reply-Templates)
+
+### Support Roles
+
+* **Listing Specialists**: New listing and current listing tickets are for listing specialists. 
+* **Review Specialists**: Reported reviews are for review specialists. 
+* **Support Specialists**: Unpublished, site tech and reported extension issues are for support specialists. 
