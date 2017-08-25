@@ -1,7 +1,3 @@
-These are the checklists and procedures used by the JED team.
-
-_Follow these procedures strictly. If you have any suggestion, please contact the Team Manager or the Assistant Team Manager._
-
 ## New Extensions Review
 
 1. Access Content / Extensions
