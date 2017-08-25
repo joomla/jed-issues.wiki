@@ -30,6 +30,12 @@ In the Info Tab:
 
 * [Extension Naming Issues Reply Templates](https://github.com/joomla/jed-issues/wiki/Extension-&-Ticket-Reply-Templates#extension-naming-issues)
 
+> Most common errors:
+>
+> 3. **Reserved words**. the extension name includes the reserved words "plugin2, "module" or "mod_".
+> 4. **Use of Joomla**. “{Extension Name} for Joomla”
+> 5. **extension specific names - Parent - Naming Conversion**. “{Extension Name} for {Parent Extension}”
+
 ### Check alias matches the listing title
 
 Check that the download link goes directly to the download or a page on the developer’s website with the download or add to cart button (it should not link to a list of extensions)
@@ -73,11 +79,23 @@ Download the extension using the blue Download button at the bottom of the Info 
 2. If all sections come back as green, yellow or blue, then the file has passed the tests.
 3. If any sections come back as red, then the file has failed. (note that third-party library files do not need to comply with the JED rules, apart from their licensing)
 
+### Known Exceptions
+
+1. "Rule encoding - Base64 or other types of encoding in the files" warnings on Controllers, OK. Otherwise, check the code.
+2. "Rule PH2", warnings on 3rd party Libraries are OK
+
 ## Extension Manifest Manual Checkup
 
 * Check that the install name matches the listing name exactly (you will need to find the XML file, or en-GB ini file to find the value of any language strings)
 * A plugin install name must have the form: “{Type} - {Extension Name}”
 * An extension-specific extension install name should have the form: “{Extension Name} for {Parent Extension}”
+
+> Most common errors:
+>
+> 1. **Install name of your extension doesn't match**. *We must manually check the name in the XML manifest.*
+> 2. **plugin name**. “{Type} - {Extension Name}”
+
+* [Extension Naming Issues Reply Templates](https://github.com/joomla/jed-issues/wiki/Extension-&-Ticket-Reply-Templates#extension-naming-issues)
 
 If any issues are found, notify the developer of them by sending a message via the Email Tab. If possible, use one of the template replies: https://github.com/joomla/jed-issues/wiki/Extension-&-Ticket-Reply-Templates
 
