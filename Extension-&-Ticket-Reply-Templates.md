@@ -135,6 +135,18 @@ Kind Regards,
 
 [Your Name]
 
+## Templates on JED
+
+Hi,
+
+The zip file of your extension includes a template. Templates are not allowed on JED.
+
+For more information: JED Entries Checklists https://extensions.joomla.org/support/knowledgebase/item/jed-entries-checklists/
+
+Please remove all occurrences of these files/folders and upload an amended zip file to your listing. When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards,
+
 ## Download Link Issues
 
 Hi,
