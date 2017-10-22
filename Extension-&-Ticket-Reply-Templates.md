@@ -394,3 +394,14 @@ Your extension has been removed from your profile.
 Have a fantastic day!
 Best regards,
 
+## Extensions promoting a Paid Service
+
+Hi,
+
+The extension loads a widget from xxxx service. xxxx service is not free and requires a payment.
+
+In these cases, the extension is oriented to promote a paid service. Thus, the extension cannot be listed as a free extension.
+
+When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be checked again.
+
+Kind Regards,
