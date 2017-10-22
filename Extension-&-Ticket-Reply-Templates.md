@@ -294,3 +294,15 @@ Overall, the whole process takes time. In order to better assist you, please do 
 This ticket has been moved to New Listing Support. If this ticket is duplicated, please, close it.
 
 Best Regards,
+
+## Poor Quality
+
+### Description of the functionality is poor
+
+Hi,
+
+I have checked your extension. The description of the functionality is poor and the detailed demo link does not show how the extension works.
+
+Please, complete your entry with a full consistent description and a working demo. When you have done this, please open a support ticket under “New Listing Support” and ask for it to be checked again.
+
+Kind Regards,
