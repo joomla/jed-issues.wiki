@@ -306,3 +306,91 @@ I have checked your extension. The description of the functionality is poor and 
 Please, complete your entry with a full consistent description and a working demo. When you have done this, please open a support ticket under “New Listing Support” and ask for it to be checked again.
 
 Kind Regards,
+
+## State Changes
+
+### JED - extension has now been published
+
+Hi,
+
+Your extension has now been published.
+
+Kind Regards
+
+### JED - extension has been published
+
+Hi, Thank you for contacting us.
+
+Your extension has been published.
+
+Have a fantastic day!
+Best regards,
+
+### JED - extension is now published
+
+Hi, Thank you for contacting us.
+
+Your extension is now published.
+
+Have a fantastic day!
+Best regards,
+
+### JED - Unpublished / New Extension
+
+Thanks for contacting us!
+
+You have an unpublished extension. You have to solve the issue with that extension before submitting a new extension.
+
+Best Regards,
+
+### JED - Unpublished - VEL
+
+Hi, Thank you for contacting us.
+
+We require the VEL resolved link, before your extension can be republished.
+
+Please, provide us with the VEL resolved link.
+
+Have a fantastic day!
+
+Best regards,
+
+### JED - Republished
+
+Hi, Thank you for contacting us.
+
+The extension has been republished.
+
+Have a fantastic day!
+
+Best regards,
+
+### JED - The extension has now been unpublished
+
+Hi,
+
+The extension has now been unpublished.
+
+Thank you for reporting!
+
+Kind Regards
+
+### JED - unpublished extensions in profile
+
+Hi, Thanks for contacting us!
+
+You have an unpublished extension in your profile.
+
+You must resolve the status of this extension before submitting new extensions.
+
+Best Regards,
+
+### JED - Removed from profile
+
+Hi, Thank you for contacting us.
+
+Your extension has been removed from your profile.
+
+Have a fantastic day!
+Best regards,
+
