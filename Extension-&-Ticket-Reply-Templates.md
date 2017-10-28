@@ -394,6 +394,24 @@ Your extension has been removed from your profile.
 Have a fantastic day!
 Best regards,
 
+### Extension already published
+
+Hi,
+
+Your extension is already published.
+
+We are processing the queue in the fastest possible that volunteers can answer.
+
+Every extension must be checked, replied and followed until it is finally published or rejected.
+
+We start the process with a simple name check ([i]where many developers fail to name the JED entry like the installed extension [/i]) and we follow with several iterations on JED Checker output https://extensions.joomla.org/extension/jedchecker/. Finally, if we find discrepancies, we have to read the source code.
+
+Overall, the whole process takes time. Additionally, we answer support tickets from the approved extensions (among other tasks).
+
+Finally, in order for us to better assist you, please do not submit multiple tickets per issue. Duplicate requests will slow down response time and may delay resolution. We recommend that you do not update tickets unless it is absolutely necessary. Updated tickets are automatically sent to the end of the processing queue.
+
+Regards,
+
 ## Extensions promoting a Paid Service
 
 Hi,
@@ -405,3 +423,4 @@ In these cases, the extension is oriented to promote a paid service. Thus, the e
 When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be checked again.
 
 Kind Regards,
+
