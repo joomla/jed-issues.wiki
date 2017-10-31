@@ -82,7 +82,7 @@ Download the extension using the blue Download button at the bottom of the Info 
 ### Known Exceptions
 
 1. "Rule encoding - Base64 or other types of encoding in the files" warnings on Controllers, OK. Otherwise, check the code.
-2. "Rule PH2", warnings on 3rd party Libraries are OK. Take into account that sometimes extensions include 3rd party libraries (err code PH2), these cases are false positives and do not have the obligation to have J_EXEC
+2. "Rule PH2", warnings on 3rd party Libraries are OK. Take into account that sometimes extensions include 3rd party libraries (err code PH2), these cases are false positives and do not have the obligation to have J_EXEC.
 
 ## Extension Manifest Manual Checkup
 
