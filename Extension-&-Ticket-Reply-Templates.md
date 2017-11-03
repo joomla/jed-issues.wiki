@@ -424,3 +424,10 @@ When you’ve finished your changes, please open a ticket under “New Listing S
 
 Kind Regards,
 
+## JED - Score algo
+
+Hi, Thanks for reaching out!
+
+Please, check this slide about how the review score is calculated: https://docs.google.com/presentation/d/1YTUvhYEK-bxoEE5-vJsjv06kZAvhpsAjSRmsY2w9GkU/edit#slide=id.g21ec0048aa_0_8
+
+Best Regards,
