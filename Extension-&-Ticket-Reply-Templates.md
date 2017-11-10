@@ -1,3 +1,16 @@
+
+## Install Name Doesn’t Match Listing Name
+
+Hi,
+
+The install name of your extension doesn't match the listing name. Please update the name in your XML/language files or request for the listing name to be changed.
+
+When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
+
+Kind Regards,
+
+[Your Name]
+
 ## Extension Naming Issues
 
 ### Reserved Words
