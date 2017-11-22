@@ -160,6 +160,18 @@ Please remove all occurrences of these files/folders and upload an amended zip f
 
 Kind Regards,
 
+## Encrypted or Obfuscated files in the Extension
+
+Hi,
+
+The zip file of your extension includes encrypted/obfuscated files. These files are not allowed on JED. If you are including minified/compressed source code, the extension must also contain the original source code.
+
+For more information: JED Entries Checklists https://extensions.joomla.org/support/knowledgebase/item/jed-entries-checklists/
+
+Please remove all occurrences of these files/folders and upload an amended zip file to your listing. When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards,
+
 ## Download Link Issues
 
 Hi,
