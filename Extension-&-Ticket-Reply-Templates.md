@@ -276,6 +276,16 @@ Kind Regards,
 
 [Your Name]
 
+## Misdirected Support Request - Reported Reviews
+
+Hi,
+
+This support category of our ticketing system is not oriented to answer about review issues.
+
+Please open a ticket under “Reported Reviews” and include the details of your case.
+
+Best Regards
+
 ## Ticket Detail is Poor
 
 Hi,
