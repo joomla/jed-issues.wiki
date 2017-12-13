@@ -466,3 +466,15 @@ Hi, Thanks for reaching out!
 Please, check this slide about how the review score is calculated: https://docs.google.com/presentation/d/1YTUvhYEK-bxoEE5-vJsjv06kZAvhpsAjSRmsY2w9GkU/edit#slide=id.g21ec0048aa_0_8
 
 Best Regards,
+
+## Trademark Complaint - Extension unpublishing
+
+Hi,
+
+We have received a trademark complaint from xxxxx. The extension is utilizing xxxxx USPTO registered mark.
+
+xxxxx has not given yyyyy express permission to utilize our marks. yyyyy is not affiliated with or endorsed by xxxxx. 
+
+We are answering the request effectively immediately removing xxxxx marks, and unpublishing the extension.
+
+Best Regards
