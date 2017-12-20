@@ -459,6 +459,26 @@ When you’ve finished your changes, please open a ticket under “New Listing S
 
 Kind Regards,
 
+## Prohibited Marketing Tactic
+
+Hi,
+
+The extension promotes a paid extension. It is incompatible with the JED Terms of Service and/or the GPL License. 
+
+The listing owner has intentionally provided "promotional information" for a version of the extension that is not compliant with the JED Terms of Service. This is considered a "Prohibited Marketing Tactic". 
+
+Additionally, the JED listing may be for an approved version, but the developer attempts to mislead the end-users into downloading/purchasing an encrypted or non-compliant version, or attempts to charge for a non-commercial version.
+
+This error code is usually given to free listings that promote features/functions that are only available in paid versions. It is also given for using the JED to advertise 'sales' and/or request reviews from your listing description. 
+
+As an additional note, any listing that links to a site that includes non-GPL Joomla extensions will not be published and/or de-listed.
+
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+
+
+Kind Regards
+
 ## JED - Score algo
 
 Hi, Thanks for reaching out!
