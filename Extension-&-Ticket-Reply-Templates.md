@@ -498,3 +498,19 @@ xxxxx has not given yyyyy express permission to utilize our marks. yyyyy is not 
 We are answering the request effectively immediately removing xxxxx marks, and unpublishing the extension.
 
 Best Regards
+
+## Two unpublished extensions
+
+Hi,
+
+You have two unpublished extensions in your profile:
+
+- ...
+
+- ...
+
+In these cases, it is not allowed to add a new extension until the unpublished extensions cases are resolved.
+
+If you no longer want to develop these extensions, you can ask for removal.
+
+Best Regards
