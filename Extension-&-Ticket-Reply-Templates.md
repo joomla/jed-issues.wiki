@@ -1,3 +1,14 @@
+## JED Checker Errors
+
+Hi,
+
+Your extension has been flagged with [XXX] errors. Please correct these issues and upload an amended zip file to your listing. The JED checker can be used to identify which files have issues - http://extensions.joomla.org/extension/jedchecker
+
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards,
+
+[Your Name]
 
 ## Install Name Doesn’t Match Listing Name
 
@@ -70,19 +81,6 @@ Kind Regards,
 [Your Name]
 
 ## JED Checker Issues
-
-### JED Checker Errors
-
-Hi,
-
-Your extension has been flagged with [XXX] errors. Please correct these issues and upload an amended zip file to your listing. The JED checker can be used to identify which files have issues - http://extensions.joomla.org/extension/jedchecker
-
-When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
-
-Kind Regards,
-
-[Your Name]
-
 
 ### Update Server Requirement
 
