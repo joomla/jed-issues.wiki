@@ -19,7 +19,7 @@ Hi,
 
 The name of your extension doesn’t comply with the JED naming conventions - an extension name cannot include the reserved words “plugin”.
 
-Please refer to the JED Naming Conventions: http://extensions.joomla.org/support/knowledgebase/item/extension-names and choose a compliant name for your listing. This new name needs to be reflected in the files of your extension, specifically in the xml and language files.
+Please refer to the JED Naming Conventions: http://extensions.joomla.org/support/knowledgebase/item/extension-names and choose a compliant name for your listing. This new name needs to be reflected in the files of your extension, specifically in the XML and language files.
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
 
@@ -128,7 +128,7 @@ Kind Regards,
 
 Hi,
 
-The zip file of your extension didn’t seem to upload correctly; please reupload it to this listing.
+The zip file of your extension didn’t seem to upload correctly; please re-upload it to this listing.
 
 When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
@@ -164,7 +164,7 @@ Kind Regards,
 
 Hi,
 
-The zip file of your extension includes encrypted/obfuscated files. These files are not allowed on JED. If you are including minified/compressed source code, the extension must also contain the original source code.
+The zip file of your extension includes encrypted/obfuscated files. These files are not allowed on JED. If you include minified/compressed source code, the extension must also contain the original source code.
 
 For more information: JED Entries Checklists https://extensions.joomla.org/support/knowledgebase/item/jed-entries-checklists/
 
@@ -230,7 +230,17 @@ Kind Regards,
 
 [Your Name]
 
-## Extension Listed on VEL
+## Extension Listed on VEL - Notice
+
+Hi,
+
+Your extension has been listed on VEL: ...
+
+We require the VEL resolved link before your extension can be republished. Please, provide us with the VEL resolved link.
+
+Kind Regards
+
+## Extension Listed on VEL - Reply
 
 Hi,
 
@@ -382,7 +392,7 @@ Best Regards,
 
 Hi, Thank you for contacting us.
 
-We require the VEL resolved link, before your extension can be republished.
+We require the VEL resolved link before your extension can be republished.
 
 Please, provide us with the VEL resolved link.
 
@@ -467,7 +477,7 @@ The extension promotes a paid extension. It is incompatible with the JED Terms o
 
 The listing owner has intentionally provided "promotional information" for a version of the extension that is not compliant with the JED Terms of Service. This is considered a "Prohibited Marketing Tactic". 
 
-Additionally, the JED listing may be for an approved version, but the developer attempts to mislead the end-users into downloading/purchasing an encrypted or non-compliant version, or attempts to charge for a non-commercial version.
+Additionally, the JED listing may be for an approved version, but the developer attempts to mislead the end-users into downloading/purchasing an encrypted or non-compliant version or attempts to charge for a non-commercial version.
 
 This error code is usually given to free listings that promote features/functions that are only available in paid versions. It is also given for using the JED to advertise 'sales' and/or request reviews from your listing description. 
 
