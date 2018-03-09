@@ -182,6 +182,16 @@ Kind Regards,
 
 [Your Name]
 
+## Miners
+
+Hi,
+
+Your extension contains technology that is not in line with the JED TOS. 
+
+Extensions listed on the JED are not permitted to promote and facilitate the inclusion of JavaScript code that would mine cryptocurrency using the CPU resources of unaware site visitors.
+
+Kind Regards
+
 ## Backlinks
 
 Hi,
