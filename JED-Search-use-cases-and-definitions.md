@@ -22,7 +22,7 @@
 1. SJ Newsletter Popup
 1. JComingSoon
 
-Status: 4/10
+Comparison between Algolia / Legacy Query: 4/10
 
 ## Searchable Attributes (ordered by importance)
 
