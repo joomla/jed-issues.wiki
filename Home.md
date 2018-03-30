@@ -1,3 +1,8 @@
+
+## JED Search
+
+* Search use-cases and definitions
+
 ## JED Team Checklist and Procedures
 
 These are the checklists and procedures used by the JED team.
