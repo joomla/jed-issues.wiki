@@ -38,3 +38,8 @@ Comparison between Algolia / Legacy Query: 4/10
 * CUSTOM RANKING - score
 * CUSTOM RANKING - num_reviews
 * CUSTOM RANKING - core_hits
+
+## How to compare Algolia vs JED Live
+
+* Visit JED Stage, type in the search box
+* Visit JED Live, test the same search query, and compare results
