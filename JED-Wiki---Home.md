@@ -1,7 +1,7 @@
 
 ## JED Search
 
-* Search use-cases and definitions
+* [Search use-cases and definitions](https://github.com/joomla/jed-issues/wiki/JED-Search-use-cases-and-definitions)
 
 ## JED Team Checklist and Procedures
 
