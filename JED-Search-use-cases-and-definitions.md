@@ -2,7 +2,7 @@
 ## Search Guidelines
 
 * First match by text in category, tags, body and title
-* Results are ordered by match and then by the score, num. reviews and hits
+* Results are ordered by match and then by the score, popular (core_hits) and num. reviews
 * Parent extensions are returned first, then 3rd. Party Extensions
 
 ## Search Use-Cases
