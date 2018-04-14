@@ -36,7 +36,7 @@ The search by the extension name returns the main extension and other related ex
 
 ## Ranking Formula (tie-breaking ranking)
 
-
+![Ranking](https://extensions.joomla.org/images/JED-Blog/ranking-20180414.jpg)
 
 ## How to compare Algolia vs JED Live
 
