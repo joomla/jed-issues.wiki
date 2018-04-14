@@ -36,8 +36,8 @@
 
 ## Ranking Formula (tie-breaking ranking)
 
-* SORT BY - is_parent_extension
 * TEXTUAL - Ranking Criteria (typo, geo, words, filters, proximity, attribute, exact)
+* CUSTOM RANKING - is_parent_extension
 * CUSTOM RANKING - score
 * CUSTOM RANKING - num_reviews
 
