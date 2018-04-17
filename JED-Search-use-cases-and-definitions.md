@@ -28,11 +28,11 @@ The search by the extension name returns the main extension and other related ex
 
 ## Searchable Attributes (ordered by importance)
 
-* core_catid
-* core_title
-* tags
-* core_created_user_id
 * core_body
+* core_catid
+* tags
+* core_title
+* core_created_user_id
 
 ## Ranking Formula (tie-breaking ranking)
 
