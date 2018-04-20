@@ -37,6 +37,7 @@ The search by the extension name returns the main extension and other related ex
 - Comparison between Algolia / Legacy Query: **42%** - 3/7
 - hikashop in the first place
 
+
 - J2Store : [JED Legacy Query](https://extensions.joomla.org/extensions/extension/?searchall=J2Store&filter%5Btags%5D%5B%5D=&filter%5Bcore_catid%5D=&filter%5Bincludes%5D=&filter%5Bversions%5D=&filter%5Btype%5D=&filter%5Bhasdemo%5D=&filter%5Bnewupdated%5D=&filter%5Bscore%5D=&dir=DESC&limitstart=&controller=filter&view=extension&layout=list&Itemid=145&clearorders=0&clearfilters=1)
 - Comparison between Algolia / Legacy Query: **85%** - 6/7
 - J2Store in the first place
