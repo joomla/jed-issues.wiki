@@ -13,6 +13,8 @@
 * core_title
 * core_created_user_id
 
+TIP: We suspect that, in the core_body, only the first paragraph produces better matches.
+
 ### Ranking Formula (tie-breaking ranking)
 
 ![Ranking](https://extensions.joomla.org/images/JED-Blog/ranking-20180414.jpg)
