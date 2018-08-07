@@ -6,9 +6,9 @@ Your extension has been flagged with [XXX] errors. Please correct these issues a
 
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Install Name Doesn’t Match Listing Name
 
@@ -18,9 +18,9 @@ The install name of your extension doesn't match the listing name. Please update
 
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Extension Naming Issues
 
@@ -34,7 +34,7 @@ Please refer to the JED Naming Conventions: http://extensions.joomla.org/support
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
 
-Kind Regards,
+Kind Regards
 
 ### Extension Specific Names
 
@@ -48,9 +48,9 @@ Also, please double check that you have checked the checkbox titled ‘Ext. Spec
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ### Use of the Word Joomla! 
 
@@ -64,9 +64,9 @@ Alternatively, if you wish to use the word Joomla! in any other form, please see
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ### Naming of Plugins
 
@@ -76,9 +76,9 @@ The install name of your plugin does not comply with the JED naming conventions 
 
 When you’ve finished your changes and have uploaded an amended zip file to your listing, please open a ticket under “New Listing Support” and ask for it to be checked again.
  
-Kind Regards,
+Kind Regards
  
-[Your Name]
+
 
 ## JED Checker Issues
 
@@ -92,9 +92,9 @@ Please make the necessary changes to your extension and upload an amended zip fi
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ### Error Reporting Issues
 
@@ -104,9 +104,9 @@ Please remove any use of error_reporting(0) from your files, use of this is disc
 
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Extension Manifest/ZIP Issues
 
@@ -118,9 +118,9 @@ The install name of your extension doesn't match the listing name. Please update
 
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ### Zip File Not Found
 
@@ -130,9 +130,9 @@ The zip file of your extension didn’t seem to upload correctly; please re-uplo
 
 When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ### Hidden Files (__MACOSX folders or .DS_Store files)
 
@@ -142,9 +142,9 @@ The zip file of your extension includes some hidden files/folders (e.g.__MACOSX 
 
 When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Templates on JED
 
@@ -156,7 +156,7 @@ For more information: JED Entries Checklists https://extensions.joomla.org/suppo
 
 Please remove all occurrences of these files/folders and upload an amended zip file to your listing. When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
-Kind Regards,
+Kind Regards
 
 ## Encrypted or Obfuscated files in the Extension
 
@@ -168,7 +168,7 @@ For more information: JED Entries Checklists https://extensions.joomla.org/suppo
 
 Please remove all occurrences of these files/folders and upload an amended zip file to your listing. When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
-Kind Regards,
+Kind Regards
 
 ## Download Link Issues
 
@@ -178,9 +178,9 @@ Please update the download link so that it goes directly to the page with the do
 
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Miners
 
@@ -188,7 +188,7 @@ Hi,
 
 Your extension contains technology that is not in line with the JED TOS. 
 
-Extensions listed on the JED are not permitted to promote and facilitate the inclusion of code that would facilitate  using the CPU resources of unaware site visitors.
+Extensions listed on the JED are not permitted to promote and facilitate the inclusion of code that would facilitate using the CPU resources of unaware site visitors.
 
 Kind Regards
 
@@ -206,9 +206,9 @@ See this page for more information. http://extensions.joomla.org/support/knowled
 
 Please make the necessary amendments to your files and then upload an amended zip file to your listing. When you've done this, open a ticket under "New Listing Support" and ask for it to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Paid Listing without License Link
 
@@ -218,9 +218,9 @@ You have listed your extension as paid but have not added a link to the license 
 
 Please update the link and then open a ticket under "New Listing Support" and ask for it to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Licensing Issues
 
@@ -234,9 +234,9 @@ Please make the necessary amendments to ensure that your extension complies with
 
 When you have finished your changes, please upload an amended zip file to your listing and then open a ticket under "New Listing Support" and ask for your extension to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Extension Listed on VEL - Notice
 
@@ -256,11 +256,21 @@ As your extension has been listed in the VEL, we require the VEL resolved link b
 
 Please, provide us with the VEL resolved link.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
 
-## Broken Links
+
+## Broken Links - New Extensions
+
+Hi,
+
+Your extension has not been approved because we have found that one or more of your links on your listing is not functioning. Please correct the links so that they go to the right URL.
+
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+
+Kind Regards
+
+## Broken Links - Published
 
 Hi,
 
@@ -268,9 +278,9 @@ Your extension has been unpublished because we have found that one or more of yo
 
 When you have done this, please reply to this ticket, and we will check it again for you.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Promoting Pro Version
 
@@ -280,9 +290,9 @@ Your extension’s description promotes the Pro version of your extension - this
 
 When you have done this, please open a support ticket under “New Listing Support” and ask for it to be checked again.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Misdirected Support Request
 
@@ -290,9 +300,9 @@ Hi,
 
 This ticket system is for developers of extensions listed on JED - we are unable to provide support for your issue. For support questions about how to use an extension, please contact the developer directly via their website.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Misdirected Support Request - Reported Reviews
 
@@ -310,9 +320,9 @@ Hi,
 
 Your ticket does not include enough information for us to be able to look into your issue. If you still have an issue, please open a new ticket and include as much information as possible, including the name of the extension and issue details.
 
-Kind Regards,
+Kind Regards
 
-[Your Name]
+
 
 ## Support Response Time
 
@@ -358,7 +368,7 @@ I have checked your extension. The description of the functionality is poor and 
 
 Please, complete your entry with a full consistent description and a working demo. When you have done this, please open a support ticket under “New Listing Support” and ask for it to be checked again.
 
-Kind Regards,
+Kind Regards
 
 ## State Changes
 
@@ -475,7 +485,7 @@ In these cases, the extension is oriented to promote a paid service. Thus, the e
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be checked again.
 
-Kind Regards,
+Kind Regards
 
 ## Prohibited Marketing Tactic
 
