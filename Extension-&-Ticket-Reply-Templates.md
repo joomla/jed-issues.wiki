@@ -21,6 +21,17 @@ When you've finished your changes, please upload an amended zip file to your lis
 Kind Regards
 
 
+## Install Name Doesn’t Match Listing Name - Plugin Case
+
+Hi,
+
+The install name of your extension "xxxx" doesn't match the listing name "yyyy". Please update the name in your XML/language files or request for the listing name to be changed.
+
+Additionally, the install name of your plugin does not comply with the JED naming conventions - plugins should have a name in the form “{Type} - {Extension Name}”. In your case, the install name of your extension must be "Sssss - yyyy".
+
+When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
+
+Kind Regards
 
 ## Extension Naming Issues
 
