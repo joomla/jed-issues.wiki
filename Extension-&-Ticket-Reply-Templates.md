@@ -553,3 +553,14 @@ In these cases, it is not allowed to add a new extension until the unpublished e
 If you no longer want to develop these extensions, you can ask for removal.
 
 Best Regards
+
+
+## Web Browser Mining
+
+Hi,
+
+The extension promotes Web Browser Mining. Your extension contains technology that is not in line with the JED Terms of Service.
+
+The extensions listed on the JED are not permitted to promote and facilitate the inclusion of JavaScript code that would mine cryptocurrency using the CPU resources of unaware site visitors.
+
+Best Regards,
