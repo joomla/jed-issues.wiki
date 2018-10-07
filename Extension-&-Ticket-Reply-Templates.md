@@ -185,9 +185,9 @@ Kind Regards
 
 Hi,
 
-Please update the download link so that it goes directly to the page with the download or the zip file.
+Please update the download link so that it goes directly to the page with the download or the zip file (not to a list of extensions).
 
-When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 Kind Regards
 
