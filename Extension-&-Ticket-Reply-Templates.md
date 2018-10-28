@@ -14,7 +14,7 @@ Kind Regards
 
 Hi,
 
-The install name of your extension doesn't match the listing name. Please update the name in your XML/language files or request for the listing name to be changed.
+The install name of your extension "xxxxx" doesn't match the listing name "yyyyy". Please update the name in your XML/language files or request for the listing name to be changed.
 
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
 
@@ -239,7 +239,7 @@ Hi,
 
 An issue has been found with the licensing of your extension.
 
-Every listing must comply with the current GPL License that Joomla! is distributed as. Currently, Joomla! is distributed using GPL v2. Other licenses are compatible with the GPL v2, and those are acceptable as well. Additionally, the JED does not allow "additional restrictions" on top of the GPL. For example, you cannot limit the usage of your extension to a limited number of domains. You may, however, sell "support" based on a limited number of domains.
+Every listing must comply with the current GPL License that Joomla! is distributed as. Currently, Joomla! is distributed using GPL v2. Other licenses are compatible with the GPL v2, and those are acceptable as well. Additionally, the JED does not allow "additional restrictions" on top of the GPL. For example, you cannot limit the installation/usage/updates of your extension to a limited number of domains. You may, however, sell the "support" service based on a limited number of domains.
 
 Please make the necessary amendments to ensure that your extension complies with the above restrictions. Also ensure that you have updated the relevant pages on your website, including the extension page and licensing page to reflect the changes that you have made.
 
