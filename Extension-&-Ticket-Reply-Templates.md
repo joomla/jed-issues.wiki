@@ -111,7 +111,7 @@ Kind Regards
 
 Hi,
 
-Please remove any use of error_reporting(0) from your files, use of this is discouraged because Joomla! provides an error_reporting option in the Global Configuration.
+Please remove any use of error_reporting(0) from your files, use of this is discouraged because of Joomla! provides an error_reporting option in the Global Configuration.
 
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
@@ -191,6 +191,22 @@ When you've finished your changes, please open a ticket under “New Listing Sup
 
 Kind Regards
 
+
+## Download Link in the Extension Page
+
+Hi,
+
+The download link is not included in the extension page.
+
+Please update the extension page so that it shows the download or the zip file.
+
+
+
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
+
+
+
+Kind Regards
 
 
 ## Miners
