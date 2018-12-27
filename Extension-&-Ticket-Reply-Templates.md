@@ -137,12 +137,11 @@ Kind Regards
 
 Hi,
 
-The zip file of your extension didn’t seem to upload correctly; please re-upload it to this listing.
+The zip file of your extension has not uploaded correctly (or there is a problem in the zip file); please re-upload it to this listing.
 
 When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
 
 Kind Regards
-
 
 
 ### Hidden Files (__MACOSX folders or .DS_Store files)
