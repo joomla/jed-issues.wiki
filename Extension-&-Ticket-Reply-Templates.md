@@ -242,9 +242,11 @@ Hi,
 
 You have listed your extension as paid but have not added a link to the license page on your website. This is required as discussed in the JED TOS.
 
-Please update the link and then open a ticket under "New Listing Support" and ask for it to be checked again.
+The license page must describe the license of the software. For instance, GPL3. The page that you have published has only ....
 
-Kind Regards
+Please update the link to include an open source software license and then open a ticket under "New Listing Support" and ask for it to be checked again.
+
+Best Regards
 
 
 
