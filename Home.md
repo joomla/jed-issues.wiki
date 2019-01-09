@@ -1,7 +1,4 @@
 
-## JED Search
-
-* [Search use-cases and definitions](https://github.com/joomla/jed-issues/wiki/JED-Search-use-cases-and-definitions)
 
 ## JED Team Checklist and Procedures
 
@@ -17,3 +14,7 @@ _Follow these checklists and procedures strictly. They are proven to check all r
 * **Listing Specialists**: New listing and current listing tickets are for listing specialists. 
 * **Review Specialists**: Reported reviews are for review specialists. 
 * **Support Specialists**: Unpublished, site tech and reported extension issues are for support specialists. 
+
+## JED Search
+
+* [Search use-cases and definitions](https://github.com/joomla/jed-issues/wiki/JED-Search-use-cases-and-definitions)
