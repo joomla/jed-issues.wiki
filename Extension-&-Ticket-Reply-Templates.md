@@ -585,3 +585,35 @@ The extension promotes Web Browser Mining. Your extension contains technology th
 The extensions listed on the JED are not permitted to promote and facilitate the inclusion of JavaScript code that would mine cryptocurrency using the CPU resources of unaware site visitors.
 
 Best Regards,
+
+## Unpublished Reviews
+
+These GitHub issues are used to report system issues. We don't discuss here specific cases. 
+
+If you submitted a review, and it was flagged, then it is removed and you can't submit a new review.
+
+Please remember, the Joomla! Extensions Directory is not responsible for any extensions listed, nor does the JED Team provide support for extensions. All reviews submissions are subject to the [Terms of Service](https://extensions.joomla.org/about-jed/terms-of-service).
+
+**Allowed and Encouraged**
+
+- A full evaluation of the extension
+- Courtesy and Honesty
+- Pros & Cons of the extension and its performance
+- Level of support received
+- Ease of usage and deployment
+- Purpose of using the extension (i.e., I used this extension for a magazine site.)
+- Level of difficulty
+- Your experience level with Joomla and web technologies
+
+**Not allowed**
+
+- Commercial disputes
+- Questions to the Developer or Others
+- Support/Feature Requests
+- Error Messages
+- Links
+- Code or Bug Reports
+- Questionable Language (including cursing)
+- Submissions via an IP masking service or VPN
+- One-line Reviews
+- Self-promotion or spam
