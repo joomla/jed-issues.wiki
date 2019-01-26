@@ -511,7 +511,7 @@ Regards,
 
 Hi,
 
-The extension requires an account on an online service. xxxx service is not free and requires a payment.
+The extension requires an account on an online service. xxxx service is not free and requires payment.
 
 In these cases, the extension is oriented to promote a paid service. Thus, the extension cannot be listed as a free extension (even if the service starts with a trial). To be listed as a free extension, the service must have at least a free tier.
 
