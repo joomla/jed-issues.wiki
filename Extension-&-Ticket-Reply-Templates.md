@@ -507,7 +507,7 @@ Finally, in order for us to better assist you, please do not submit multiple tic
 
 Regards,
 
-## Extensions promoting a Paid Service
+## Extensions promoting a Paid Service - Cloud Service
 
 Hi,
 
