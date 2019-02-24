@@ -507,6 +507,16 @@ Finally, in order for us to better assist you, please do not submit multiple tic
 
 Regards,
 
+## Extensions - In fact, a Cloud Service
+
+Hi,
+
+We have re-checked your extension. According to the description, it looks like a regular GPL extension. But, your extension requires a login to a cloud service and the functionality heavily depends on your service.
+
+Please, clarify the status and the functionality that the extension provides without your service (available even being offline), and what features are available from your site.
+
+Best Regards
+
 ## Extensions promoting a Paid Service - Cloud Service
 
 Hi,
