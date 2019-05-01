@@ -5,19 +5,21 @@
 * Results are ordered by *Ranking Formula (tie-breaking ranking)*
 * Parent extensions are returned first, then 3rd. Party Extensions
 
-### Searchable Attributes (ordered by importance)
+#### Algolia Index Creation
 
-* core_body
-* core_catid
-* tags
-* core_title
-* core_created_user_id
+![Algolia Index Creation](https://extensions.joomla.org/images/JED-Blog/Algolia-201905/index_creation.png)
 
-TIP: We suspect that, in the core_body, only the first paragraph produces better matches.
+#### Relevance essentials - Searchable attributes
 
-### Ranking Formula (tie-breaking ranking)
+![Relevance essentials - Searchable attributes](https://extensions.joomla.org/images/JED-Blog/Algolia-201905/relevance_essentials_searchable_attributes.png)
 
-![Ranking](https://extensions.joomla.org/images/JED-Blog/ranking-20180414.jpg)
+#### Relevance essentials - Ranking and Sorting
+
+![Relevance essentials - Ranking and Sorting](https://extensions.joomla.org/images/JED-Blog/Algolia-201905/relevance_essentials_ranking_and_sorting.png)
+
+#### Filtering and Faceting - Facets
+
+![Filtering and Faceting - Facets](https://extensions.joomla.org/images/JED-Blog/Algolia-201905/filtering_and_faceting_facets.png)
 
 ## Search Use-Cases
 
