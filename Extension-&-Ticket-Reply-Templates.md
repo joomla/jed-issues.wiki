@@ -4,7 +4,7 @@ Hi,
 
 Your extension has been flagged with [XXX] errors. Please correct these issues and upload an amended zip file to your listing. The JED checker can be used to identify which files have issues - http://extensions.joomla.org/extension/jedchecker
 
-When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 Kind Regards
 
@@ -16,7 +16,7 @@ Hi,
 
 The install name of your extension "xxxxx" doesn't match the listing name "yyyyy". Please update the name in your XML/language files or request for the listing name to be changed.
 
-When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
+When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be rechecked, stating which of the above options you prefer.
 
 Kind Regards
 
@@ -29,7 +29,7 @@ The install name of your extension "xxxx" doesn't match the listing name "yyyy".
 
 Additionally, the install name of your plugin does not comply with the JED naming conventions - plugins should have a name in the form “{Type} - {Extension Name}”. In your case, the install name of your extension must be "Sssss - yyyy".
 
-When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
+When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be rechecked, stating which of the above options you prefer.
 
 Kind Regards
 
@@ -85,7 +85,7 @@ Hi,
  
 The install name of your plugin does not comply with the JED naming conventions - plugins should have a name in the form “{Type} - {Extension Name}”. Please make the necessary amendments in your XML or language files.
 
-When you’ve finished your changes and have uploaded an amended zip file to your listing, please open a ticket under “New Listing Support” and ask for it to be checked again.
+When you’ve finished your changes and have uploaded an amended zip file to your listing, please open a ticket under “New Listing Support” and ask for it to be rechecked.
  
 Kind Regards
  
@@ -101,7 +101,7 @@ Extensions uploaded to JED after 10th January 2017 are required to implement the
 
 Please make the necessary changes to your extension and upload an amended zip file to your listing. Also, please ensure that you have checked the ‘Joomla! Update System’ checkbox on the edit page of your listing.
 
-When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be checked again.
+When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be rechecked.
 
 Kind Regards
 
@@ -113,7 +113,7 @@ Hi,
 
 Please remove any use of error_reporting(0) from your files, use of this is discouraged because of Joomla! provides an error_reporting option in the Global Configuration.
 
-When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again.
+When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 Kind Regards
 
@@ -127,7 +127,7 @@ Hi,
 
 The install name of your extension doesn't match the listing name. Please update the name in your XML/language files or request for the listing name to be changed.
 
-When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be checked again, stating which of the above options you prefer.
+When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be rechecked, stating which of the above options you prefer.
 
 Kind Regards
 
@@ -139,7 +139,7 @@ Hi,
 
 The zip file of your extension has not uploaded correctly (or there is a problem in the zip file); please re-upload it to this listing.
 
-When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 Kind Regards
 
@@ -150,7 +150,7 @@ Hi,
 
 The zip file of your extension includes some hidden files/folders (e.g.__MACOSX folders or .DS_Store files), that can cause issues on some hosting providers. Please remove all occurrences of these files/folders and upload an amended zip file to your listing.
 
-When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 Kind Regards
 
@@ -164,7 +164,7 @@ The zip file of your extension includes a template. Templates are not allowed on
 
 For more information: JED Entries Checklists https://extensions.joomla.org/support/knowledgebase/item/jed-entries-checklists/
 
-Please remove all occurrences of these files/folders and upload an amended zip file to your listing. When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+Please remove all occurrences of these files/folders and upload an amended zip file to your listing. When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 Kind Regards
 
@@ -176,7 +176,7 @@ The zip file of your extension includes encrypted/obfuscated files. These files 
 
 For more information: JED Entries Checklists https://extensions.joomla.org/support/knowledgebase/item/jed-entries-checklists/
 
-Please remove all occurrences of these files/folders and upload an amended zip file to your listing. When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+Please remove all occurrences of these files/folders and upload an amended zip file to your listing. When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 Kind Regards
 
@@ -234,7 +234,7 @@ Your extension contains backlinks that are not in line with the JED TOS. Extensi
 - The backlink can only point to the developer's distribution site
 See this page for more information. http://extensions.joomla.org/support/knowledgebase/item/backlinks
 
-Please make the necessary amendments to your files and then upload an amended zip file to your listing. When you've done this, open a ticket under "New Listing Support" and ask for it to be checked again.
+Please make the necessary amendments to your files and then upload an amended zip file to your listing. When you've done this, open a ticket under "New Listing Support" and ask for it to be rechecked.
 
 Kind Regards
 
@@ -248,7 +248,7 @@ You have listed your extension as paid but have not added a link to the license 
 
 The license page must describe the license of the software. For instance, GPL3. The page that you have published has only ....
 
-Please update the link to include an open source software license and then open a ticket under "New Listing Support" and ask for it to be checked again.
+Please update the link to include an open source software license and then open a ticket under "New Listing Support" and ask for it to be rechecked.
 
 Best Regards
 
@@ -264,7 +264,7 @@ Every listing must comply with the current GPL License that Joomla! is distribut
 
 Please make the necessary amendments to ensure that your extension complies with the above restrictions. Also ensure that you have updated the relevant pages on your website, including the extension page and licensing page to reflect the changes that you have made.
 
-When you have finished your changes, please upload an amended zip file to your listing and then open a ticket under "New Listing Support" and ask for your extension to be checked again.
+When you have finished your changes, please upload an amended zip file to your listing and then open a ticket under "New Listing Support" and ask for your extension to be rechecked.
 
 Kind Regards
 
@@ -298,7 +298,7 @@ Hi,
 
 Your extension has not been approved because we have found that one or more of your links on your listing is not functioning. Please correct the links so that they go to the right URL.
 
-When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 Kind Regards
 
@@ -320,7 +320,7 @@ Hi,
 
 Your extension’s description promotes the Pro version of your extension - this is against the JED rules. Please amend your description and remove any mentions of the Pro version.
 
-When you have done this, please open a support ticket under “New Listing Support” and ask for it to be checked again.
+When you have done this, please open a support ticket under “New Listing Support” and ask for it to be rechecked.
 
 Kind Regards
 
@@ -398,7 +398,7 @@ Hi,
 
 I have checked your extension. The description of the functionality is poor and the detailed demo link does not show how the extension works.
 
-Please, complete your entry with a full consistent description and a working demo. When you have done this, please open a support ticket under “New Listing Support” and ask for it to be checked again.
+Please, complete your entry with a full consistent description and a working demo. When you have done this, please open a support ticket under “New Listing Support” and ask for it to be rechecked.
 
 Kind Regards
 
@@ -525,7 +525,7 @@ The extension requires an account on an online service. xxxx service is not free
 
 In these cases, the extension is oriented to promote a paid service. Thus, the extension cannot be listed as a free extension (even if the service starts with a trial). To be listed as a free extension, the service must have at least a free tier.
 
-When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be checked again.
+When you’ve finished your changes, please open a ticket under “New Listing Support” and ask for it to be rechecked.
 
 Kind Regards
 
@@ -543,7 +543,7 @@ This error code is usually given to free listings that promote features/function
 
 As an additional note, any listing that links to a site that includes non-GPL Joomla extensions will not be published and/or de-listed.
 
-When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be checked again.
+When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 
 
@@ -556,6 +556,20 @@ Hi, Thanks for reaching out!
 Please, check this slide about how the review score is calculated: https://docs.google.com/presentation/d/1YTUvhYEK-bxoEE5-vJsjv06kZAvhpsAjSRmsY2w9GkU/edit#slide=id.g21ec0048aa_0_8
 
 Best Regards,
+
+## Trademark Usage
+
+Hi,
+
+Your domain is utilizing the Joomla USPTO-registered trademark.
+
+Joomla has not given you express permission to utilize the marks. xxxxxx is not affiliated with or endorsed by Joomla.
+
+Please, remove the usage of Joomla trademark from your domain and remove any other references that could confuse users. Alternatively, you can ask for permission to use the trademark: https://tm.joomla.org/
+
+When you've finished your changes, please open a ticket under "New Listing Support" and ask for your extension to be rechecked.
+
+Best Regards
 
 ## Trademark Complaint - Extension unpublishing
 
@@ -627,3 +641,4 @@ Please remember, the Joomla! Extensions Directory is not responsible for any ext
 - Submissions via an IP masking service or VPN
 - One-line Reviews
 - Self-promotion or spam
+
