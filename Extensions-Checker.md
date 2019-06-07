@@ -67,11 +67,18 @@ The aim of the project is creating the service to coordinate and manage the stan
 
 ### Visual Prototype of the future JED Checker Online
 
+![Visual Prototype of the future JED Checker Online](https://extensions.joomla.org/images/jed-checker/checker-service-1.png)
+
+![Visual Prototype of the future JED Checker Online](https://extensions.joomla.org/images/jed-checker/checker-service-2.png)
 
 ### Current JED Checker v2
 
 The current JED Checker implements a set of custom rules to validate a few points in the extensions. JED Checker v2 is a free small component, initially developed by Compojoom, and now supported by the JED Team. 
+
+![Current JED Checker v2](https://extensions.joomla.org/images/jed-checker/jed-checker-1.png)
 
 ### PrestaShop Module Validator
 
 The PrestaShop validator is a similar service offered to check modules for the e-commerce suite. https://validator.prestashop.com
+
+![PrestaShop Module Validator](https://extensions.joomla.org/images/jed-checker/ps-validator.png)
