@@ -7,12 +7,14 @@ _Follow these checklists and procedures strictly. They are proven to check all r
 * [JED Listing Approval Checklist](https://github.com/joomla/jed-issues/wiki/Listing-Approval-Checklist)
 * [Extension & Ticket Reply Templates](https://github.com/joomla/jed-issues/wiki/Extension-&-Ticket-Reply-Templates)
 
-## JED Sub-systems
+## JED Systems
 
 The JED is operated through several sub-systems in the general architecture:
 
+- Main Site: a Joomla site, backed by a bespoke extension, com_jed.
 - [Ticketing System](https://github.com/joomla/jed-issues/wiki/Ticketing-System)
 - [Search System](https://github.com/joomla/jed-issues/wiki/JED-Search-use-cases-and-definitions)
+- [Extensions Checker](https://github.com/joomla/jed-issues/wiki/Extensions-Checker)
 
 ## JED Development
 
