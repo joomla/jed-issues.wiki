@@ -95,7 +95,9 @@ The PrestaShop validator is a similar service offered to check modules for the e
 
 Yes, the packages must be valid Joomla extensions. The service will apply validations incrementally until all points are approved. The tool will be designed to help extension developers/owners, developing their own extension. _The service will not be an audit tool, producing complete reports or assessments_. The 
 
+## Ideas - Nice to have
 
+- "smoke test" (like https://plugintests.com/#faq does for WordPress plugins)
 
 
 
