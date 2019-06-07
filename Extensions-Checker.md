@@ -9,12 +9,18 @@ JED Checker is currently the main tool to validate the extensions. All extension
 ## JED Checker Online Service - To be developed
 
 - JED Checker Online - Project Leader: TBD
-- JED Team Leader / Wiki Author: Anibal Sanchez (JED Team Leader)
+- JED Team Leader / Wiki curator: Anibal Sanchez (JED Team Leader)
 - Stakeholders: David Jardin (JSST Team Leader) and Harald Leithner (Production Department Coordinator)
 
 ### Business need
 
 JED checker is our primary tool to improve the quality of Joomla extensions and promote good practices of coding among the community. This project aims to create the next iteration of JED Checker to provide an accurate assessment of the quality of an extension.
+
+Keep in mind these guidelines. JED Checker will provide:
+
+- _Education_ on the project practices and the general PHP quality recommendations
+- _Direction_ about what is recommended/required
+- _Example_ Sample code about how the issues can be solved
 
 We propose a new comprehensive service to validate extensions, backed by professional well-known and proven tools. Sample URLs: 
 
@@ -82,3 +88,14 @@ The current JED Checker implements a set of custom rules to validate a few point
 The PrestaShop validator is a similar service offered to check modules for the e-commerce suite. https://validator.prestashop.com
 
 ![PrestaShop Module Validator](https://extensions.joomla.org/images/jed-checker/ps-validator.png)
+
+## FAQ
+
+- Online JED validator will allow me to check side projects for free?
+
+Yes, the packages must be valid Joomla extensions. The service will apply validations incrementally until all points are approved. The tool will be designed to help extension developers/owners, developing their own extension. _The service will not be an audit tool, producing complete reports or assessments_. The 
+
+
+
+
+
