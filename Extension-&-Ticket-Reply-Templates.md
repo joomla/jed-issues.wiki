@@ -6,6 +6,9 @@ Your extension has been flagged with [XXX] errors. Please correct these issues a
 
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
+REF: Submission Error Codes
+https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
+
 Kind Regards
 
 
@@ -105,7 +108,8 @@ When you’ve finished your changes, please open a ticket under “New Listing S
 
 Kind Regards
 
-
+REF: Submission Error Codes
+https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
 
 ### Error Reporting Issues
 
@@ -374,6 +378,9 @@ Finally, in order for us to better assist you, please do not submit multiple tic
 
 Best Regards,
 
+REF: Submission Error Codes
+https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
+
 ### Response Time - New Extensions
 
 Hi, Thanks for reaching out!
@@ -389,6 +396,9 @@ Overall, the whole process takes time. In order to better assist you, please do 
 This ticket has been moved to New Listing Support. If this ticket is duplicated, please, close it.
 
 Best Regards,
+
+REF: Submission Error Codes
+https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
 
 ## Poor Quality
 
@@ -506,6 +516,9 @@ Overall, the whole process takes time. Additionally, we answer support tickets f
 Finally, in order for us to better assist you, please do not submit multiple tickets per issue. Duplicate requests will slow down response time and may delay resolution. We recommend that you do not update tickets unless it is absolutely necessary. Updated tickets are automatically sent to the end of the processing queue.
 
 Regards,
+
+REF: Submission Error Codes
+https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
 
 ## Extensions - In fact, a Cloud Service
 
