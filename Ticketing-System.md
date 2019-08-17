@@ -5,8 +5,8 @@ In this year, we plan to review the implementation of the ticketing system and t
 ### Support Roles
 
 * **Listing Specialists**: New listing and current listing tickets are for listing specialists. 
-* **Review Specialists**: Reported reviews are for review specialists. 
-* **Support Specialists**: Unpublished, site tech and reported extension issues are for support specialists. 
+* **Reported Extensions Support**: Reported extensions issues are for support specialists. 
+* **Reported Reviews Support**: Reported reviews are for review specialists. 
 
 ### GAP Analysis
 
