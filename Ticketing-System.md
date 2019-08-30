@@ -2,11 +2,23 @@
 
 In this year, we plan to review the implementation of the ticketing system and the associated support workflows to update the practice according to match the current community requirements.
 
-### Support Roles
+### Support Departments and Groups
 
 * **Listing Specialists**: New listing and current listing tickets are for listing specialists. 
 * **Reported Extensions Support**: Reported extensions issues are for support specialists. 
 * **Reported Reviews Support**: Reported reviews are for review specialists. 
+
+#### Departments
+
+![Departments](https://extensions.joomla.org/images/Support/Departments.png)
+
+#### Staff Groups
+
+![Staff Groups](https://extensions.joomla.org/images/Support/Staff-Groups.png)
+
+#### Support Members
+
+![Staff-Members](https://extensions.joomla.org/images/Support/Staff-Members.png)
 
 ### GAP Analysis
 
@@ -41,18 +53,19 @@ The current procedures are:
 - Reported Review
 - Site Technical Issues
 
-### 2019 Support Procedures
+### 2019 Support System
 
-To be defined ....
+#### Procedures
 
-- New Extensions Approval / New Listing Support
-- Current Listing Support
-- Unpublished Support
+- Listing Support
 - Reported Extension
 - Reported Review
-- Site Technical Issues
 
-#### 2019 Ticketing System Features
+#### Statuses
+
+![Statuses](https://extensions.joomla.org/images/Support/Statuses.png)
+
+#### Features
 
 To be defined ....
 
