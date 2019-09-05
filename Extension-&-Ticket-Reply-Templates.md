@@ -366,7 +366,7 @@ Kind Regards
 
 Hi, Thanks for reaching out!
 
-We are processing the queue in the fastest possible that volunteers can answer. Every ticket must be checked, replied, and followed until it is finally solved.
+We are processing the queue in the fastest possible way that volunteers can answer. Every ticket must be checked, replied, and followed until it is finally solved.
 
 Finally, for us to better assist you, please do not submit multiple tickets per issue, and refrain of contacting us personally or by other social media means. Duplicate requests will slow down response time and may delay resolution. We recommend that you do not update tickets unless it is absolutely necessary. Updated tickets are automatically sent to the end of the processing queue.
 
@@ -376,7 +376,7 @@ Best Regards
 
 Hi, Thanks for reaching out!
 
-We are processing the queue in the fastest possible that volunteers can answer.
+We are processing the queue in the fastest possible way that volunteers can answer.
 
 Every extension must be checked, replied and followed until it is finally published or rejected.
 
@@ -395,7 +395,7 @@ https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
 
 Hi, Thanks for reaching out!
 
-We are processing the queue in the fastest possible that volunteers can answer.
+We are processing the queue in the fastest possible way that volunteers can answer.
 
 Every extension must be checked, replied and followed until it is finally published or rejected.
 
