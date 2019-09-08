@@ -68,7 +68,7 @@ The current procedures are:
 #### Listing - Predefined Subjects
 
 - NEW - Please, check the extension for publishing
-- NEW - Install name matches the listing, please, review again
+- NEW - Now the install name matches the listing, please, review again
 - NEW - JED Checker errors solved, please, review again
 - NEW - Paid cloud services 
 - NEW - Pending extension status?
