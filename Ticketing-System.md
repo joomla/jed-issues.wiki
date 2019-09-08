@@ -65,6 +65,27 @@ The current procedures are:
 
 ![Statuses](https://extensions.joomla.org/images/Support/Statuses.png)
 
+#### Listing - Predefined Subjects
+
+- NEW - Please, check the extension for publishing
+- NEW - Install name matches the listing, please, review again
+- NEW - JED Checker errors solved, please, review again
+- NEW - Paid cloud services 
+- NEW - Pending extension status?
+- NEW - Other listing questions
+- UPDATE - Unpublished extension, broken links fixed
+- RENAME - Please, rename the extension
+- DELETE - Please, remove the extension
+- Other listing issues
+
+#### Reported Extension - Predefined Subjects
+
+- Extension Report
+
+#### Reported Review - Predefined Subjects
+
+- Review Report
+
 #### Features
 
 To be defined ....
