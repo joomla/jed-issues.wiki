@@ -54,17 +54,17 @@ Kind Regards
 
 Hi,
 
-The name of your extension doesn’t comply with the JED naming conventions - extension specific listings should have a name in the form “{Extension Name} for {Parent Extension}”.
+The name of your extension doesn’t comply with the JED naming conventions - extension-specific listings should have a name in the form “{Extension Name} for {Parent Extension}”.
+
+In your case, it must be "xxx yyyy for zzzz".
 
 Please refer to the JED Naming Conventions: http://extensions.joomla.org/support/knowledgebase/item/extension-names and choose a compliant name for your listing. This new name needs to be reflected in the files of your extension, specifically in the XML and language files.
 
-Also, please double check that you have checked the checkbox titled ‘Ext. Specific Addon - Specific add-on that requires another ext. to operate’ and that you have selected the parent extension from the drop-down found in the ‘Info’ tab on the extension management page.
+Also, please double-check that you have checked the checkbox titled ‘Ext. Specific Addon - Specific add-on that requires another ext. to operate’ and that you have selected the parent extension from the drop-down found in the ‘Info’ tab on the extension management page.
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
 
 Kind Regards
-
-
 
 ### Use of the Word Joomla! 
 
