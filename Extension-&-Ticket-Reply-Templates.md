@@ -17,7 +17,7 @@ Kind Regards
 
 Hi,
 
-The install name of your extension "xxxxx" doesn't match the listing name "yyyyy". Please update the name in your XML/language files or request for the listing name to be changed.
+The install name of your extension "xxxxx" doesn't match the listing name "yyyyy". Please update the name to your XML/language files or request for the listing name to be changed.
 
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be rechecked, stating which of the above options you prefer.
 
@@ -28,7 +28,7 @@ Kind Regards
 
 Hi,
 
-The install name of your extension "xxxx" doesn't match the listing name "yyyy". Please update the name in your XML/language files or request for the listing name to be changed.
+The install name of your extension "xxxx" doesn't match the listing name "yyyy". Please update the name to your XML/language files or request for the listing name to be changed.
 
 Additionally, the install name of your plugin does not comply with the JED naming conventions - plugins should have a name in the form “{Type} - {Extension Name}”. In your case, the install name of your extension must be "Sssss - yyyy".
 
@@ -86,7 +86,7 @@ Kind Regards
 
 Hi,
  
-The install name of your plugin does not comply with the JED naming conventions - plugins should have a name in the form “{Type} - {Extension Name}”. Please make the necessary amendments in your XML or language files.
+The install name of your plugin does not comply with the JED naming conventions - plugins should have a name in the form “{Type} - {Extension Name}”. Please make the necessary amendments to your XML or language files.
 
 When you’ve finished your changes and have uploaded an amended zip file to your listing, please open a ticket under “New Listing Support” and ask for it to be rechecked.
  
@@ -129,7 +129,7 @@ Kind Regards
 
 Hi,
 
-The install name of your extension doesn't match the listing name. Please update the name in your XML/language files or request for the listing name to be changed.
+The install name of your extension doesn't match the listing name. Please update the name to your XML/language files or request for the listing name to be changed.
 
 When you've finished your changes, please upload an amended zip file to your listing and then open a ticket under “New Listing Support” and ask for your extension to be rechecked, stating which of the above options you prefer.
 
