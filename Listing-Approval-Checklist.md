@@ -1,4 +1,4 @@
-## Extension Name Checklist
+## Extension Review Checklist
 
 > Procedure: New Extensions Review
 > 
@@ -41,7 +41,7 @@ In the Info Tab:
 Check that the download link goes directly to the download or a page on the developer’s website with the download or add to cart button (it should not link to a list of extensions)
 Select the ‘Requires Registration to Download’ option if the extension is listed as free and the download cannot be started without registering an account
 
-* Check that an appropriate category has been selected
+## Check that an appropriate category has been selected
 
 ## Content Checklist
 
