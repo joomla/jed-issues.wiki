@@ -36,7 +36,7 @@ In the Info Tab:
 > 4. **Use of Joomla**. “{Extension Name} for Joomla”
 > 5. **extension specific names - Parent - Naming Conversion**. “{Extension Name} for {Parent Extension}”
 
-### Check alias matches the listing title
+### Check that the download link goes directly to the download
 
 Check that the download link goes directly to the download or a page on the developer’s website with the download or add to cart button (it should not link to a list of extensions)
 Select the ‘Requires Registration to Download’ option if the extension is listed as free and the download cannot be started without registering an account
