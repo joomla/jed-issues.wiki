@@ -242,6 +242,15 @@ Please make the necessary amendments to your files and then upload an amended zi
 
 Kind Regards
 
+## Paid Listing with Limited Distribution and GPL License
+
+Hi,
+
+You have listed your extension as paid and licensed it as GPL, however, your payment options are limiting the distribution to a certain number of domains. This is a conflict with the GPL license. GPL software can be distributed to any number of domains/sites.
+
+Please update the payment link to resolve the licensing conflict and then open a ticket under "New Listing Support" and ask for it to be rechecked.
+
+Best Regards
 
 
 ## Paid Listing without License Link
