@@ -427,7 +427,7 @@ Hi,
 
 I have checked your extension. The description of the functionality is poor and the detailed demo link does not show how the extension works.
 
-Please, complete your entry with a full consistent description and a working demo. When you have done this, please open a support ticket under “New Listing Support” and ask for it to be rechecked.
+Please, complete your entry with a fully consistent description and a working demo. When you have done this, please open a support ticket under “New Listing Support” and ask for it to be rechecked.
 
 Kind Regards
 
@@ -648,7 +648,7 @@ These GitHub issues are used to report system issues. We don't discuss here spec
 
 If you submitted a review, and it was flagged, then it is removed and you can't submit a new review.
 
-Please remember, the Joomla! Extensions Directory is not responsible for any extensions listed, nor does the JED Team provide support for extensions. All reviews submissions are subject to the [Terms of Service](https://extensions.joomla.org/about-jed/terms-of-service).
+Please remember, the Joomla! Extensions Directory is not responsible for any extensions listed, nor does the JED Team provide support for extensions. All review submissions are subject to the [Terms of Service](https://extensions.joomla.org/about-jed/terms-of-service).
 
 **Allowed and Encouraged**
 
@@ -674,3 +674,12 @@ Please remember, the Joomla! Extensions Directory is not responsible for any ext
 - One-line Reviews
 - Self-promotion or spam
 
+## Wrong Category
+
+Hi,
+
+You are requesting to list the extension in the "Access & Security" category, however, the description does not match the category scope.
+
+Please, review the assigned category, once it is done and ask to be rechecked replying to this ticket.
+
+Regards
