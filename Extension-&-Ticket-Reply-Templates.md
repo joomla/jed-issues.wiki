@@ -683,3 +683,13 @@ You are requesting to list the extension in the "Access & Security" category, ho
 Please, review the assigned category, once it is done and ask to be rechecked replying to this ticket.
 
 Regards
+
+## About warez sites / Unauthorized publishers
+
+Hi,
+
+From the Joomla project, we do not have legal grounds to take action against the publisher.
+
+Since you are the author of the extension, the copyright owner, you can send a "cease and desist letter" to the publisher, and continue the appropriate process until it is unpublished.
+
+Hope this helps! Let us know if there is anything else we can do.
