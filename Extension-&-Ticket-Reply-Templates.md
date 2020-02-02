@@ -693,3 +693,15 @@ From the Joomla project, we do not have legal grounds to take action against the
 Since you are the author of the extension, the copyright owner, you can send a "cease and desist letter" to the publisher, and continue the appropriate process until it is unpublished.
 
 Hope this helps! Let us know if there is anything else we can do.
+
+## Improper forks
+
+Hi,
+
+You are trying to submit "xxxxx" (a well-known extension) as "yyyy". 
+
+If you plan to fork the original extension, you must follow the guidelines to create a proper fork. For more information about Forked Extensions:
+
+https://extensions.joomla.org/support/knowledgebase/item/forked-extensions/
+
+Kind Regards
