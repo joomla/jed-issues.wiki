@@ -11,11 +11,11 @@
 
 #### Relevance essentials - Searchable attributes
 
-![Relevance essentials - Searchable attributes](https://extensions.joomla.org/images/JED-Blog/Algolia-201905/relevance_essentials_searchable_attributes.png)
+![Relevance essentials - Searchable attributes](https://extensions.joomla.org/images/JED-Blog/Algolia-202003/relevance_essentials_searchable_attributes.png)
 
 #### Relevance essentials - Ranking and Sorting
 
-![Relevance essentials - Ranking and Sorting](https://extensions.joomla.org/images/JED-Blog/Algolia-201905/relevance_essentials_ranking_and_sorting.png)
+![Relevance essentials - Ranking and Sorting](https://extensions.joomla.org/images/JED-Blog/Algolia-202003/relevance_essentials_ranking_and_sorting.png)
 
 #### Filtering and Faceting - Facets
 
