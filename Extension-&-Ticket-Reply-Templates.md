@@ -321,7 +321,7 @@ Hi,
 
 Your extension has been unpublished because we have found that one or more of your links on your listing is not functioning. Please correct this link so that it goes to the right URL.
 
-When you have done this, please reply to this ticket, and we will check it again for you.
+When you have done this, please open ticket and we will check it again for you.
 
 Kind Regards
 
@@ -680,7 +680,7 @@ Hi,
 
 You are requesting to list the extension in the "Access & Security" category, however, the description does not match the category scope.
 
-Please, review the assigned category, once it is done and ask to be rechecked replying to this ticket.
+Please, review the assigned category, once it is done and ask to be rechecked opening a ticket.
 
 Regards
 
