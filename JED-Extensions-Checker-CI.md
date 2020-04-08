@@ -59,7 +59,7 @@ The developer will have a trusted tool to evaluate the extension during the init
 
 The project will use and integrate the same quality tools used in Joomla CMS development. They will be adapted and streamlined to validate a third-party extension in an automated way. The final list of tools is under review. This is the current list of available tools/services:
 
-- RIPS service. https://www.ripstech.com/ - KB https://kb.ripstech.com/doc/latest
+- -RIPS service. https://www.ripstech.com/ - KB https://kb.ripstech.com/doc/latest-
 - PhpCS
 - SonarQube
 - PhpMD, phpcpd, etc.
