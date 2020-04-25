@@ -265,7 +265,17 @@ Please update the link to include an open-source software license and then open 
 
 Best Regards
 
+## Free Listing with Wrong License Link
 
+Hi,
+
+You have listed your extension as free and you have defined the license page with the pricing page.
+
+The license page must describe the license of the software. For instance, GPL3. The page that you have published has only the pricing of your service.
+
+Please update the link to include an open-source software license (since your extension is free, you could leave the license page field blank) and ask for it to be rechecked.
+
+Best Regards
 
 ## Licensing Issues
 
