@@ -715,3 +715,11 @@ If you plan to fork the original extension, you must follow the guidelines to cr
 https://extensions.joomla.org/support/knowledgebase/item/forked-extensions/
 
 Kind Regards
+
+## Extension Quality Level
+
+Hi,
+
+The extension description does not provide a minimum level of details of what it does and the associated site also lacks a minimum level of information.
+
+Please, submit a full description of the extension and the associated website. You can check other approved extension as a guideline.
