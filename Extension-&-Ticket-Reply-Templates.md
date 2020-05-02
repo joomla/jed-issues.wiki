@@ -357,6 +357,13 @@ This ticket system is for developers of extensions listed on JED - we are unable
 
 Kind Regards
 
+## Misdirected Support Request - JED System Issues
+
+Hi,
+
+This ticket system is for developers of extensions listed on JED.
+
+Please, if you have found a system issue, report it here: https://github.com/joomla/jed-issues/issues
 
 
 ## Misdirected Support Request - Reported Reviews
