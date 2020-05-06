@@ -347,7 +347,11 @@ When you have done this, please open a support ticket under “New Listing Suppo
 
 Kind Regards
 
+## Redirection to Support ticketing system
 
+Customer support is provided through our ticketing system. https://extensions.joomla.org/support/support-tickets/. 
+
+Please, open a new issue describing your problem in detail. The support team will be glad to help you.
 
 ## Misdirected Support Request
 
