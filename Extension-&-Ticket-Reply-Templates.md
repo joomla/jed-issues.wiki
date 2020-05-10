@@ -733,4 +733,4 @@ Hi,
 
 The extension description does not provide a minimum level of details of what it does and the associated site also lacks a minimum level of information.
 
-Please, submit a full description of the extension and the associated website. You can check other approved extension as a guideline.
+Please, submit a full description of the extension and the associated website. You can check other approved extensions as a guideline.
