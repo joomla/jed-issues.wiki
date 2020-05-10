@@ -734,3 +734,12 @@ Hi,
 The extension description does not provide a minimum level of details of what it does and the associated site also lacks a minimum level of information.
 
 Please, submit a full description of the extension and the associated website. You can check other approved extensions as a guideline.
+
+## JED Checker Link Test
+
+These are the commands to investigate links and false positives:
+
+```bash
+php -a
+print_r(get_headers('https://www.the-extension-domain.com/the-extension-page-link.html'));
+```
