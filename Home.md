@@ -1,5 +1,8 @@
 ## Frequently Answered Questions about Joomla 4
 
+This is the first draft of a Joomla 4 FAQ for extensions developers.
+
+[Frequently Answered Questions about Joomla 4](https://github.com/joomla/jed-issues/wiki/Frequently-Answered-Questions-about-Joomla-4)
 
 ## JED Team Checklist and Procedures
 
