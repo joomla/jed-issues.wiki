@@ -1,3 +1,6 @@
+## Frequently Answered Questions about Joomla 4
+
+
 ## JED Team Checklist and Procedures
 
 These are the checklists and procedures used by the JED team.
