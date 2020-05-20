@@ -6,11 +6,11 @@ This is the official reference of Potential backward compatibility issues in Joo
 
 ## Is the namespacing of extensions mandatory or recommended on Joomla 4?
 
-?
+It is recommended.
 
 ## Can an extension without namespaces run on Joomla 4?
 
-?
+Yes
 
 ## What is Joomla 3.10 compatibility layer?
 
@@ -32,6 +32,8 @@ For more information: https://magazine.joomla.org/all-issues/may-2020/joomla-3-1
 
 ## Is there a new recommended extension directory organization?
 
+Yes, this is the new extension organization:
+
 - forms
 - helpers
 - src
@@ -42,8 +44,6 @@ For more information: https://magazine.joomla.org/all-issues/may-2020/joomla-3-1
     - Service
     - View
 - tmpl
-
-?
 
 ## Is there a new priority of view overrides?
 
@@ -57,17 +57,17 @@ Reference: https://docs.joomla.org/Understanding_Output_Overrides
 
 ## Can an extension follow the Joomla 3 extension organization? 
 
-?
+Yes
 
 ## Is mandatory the use of namespaces in Joomla 4?
 
-?
+No
 
 ## Is Joomla 4 organized by PSR4 autoloading?
 
 Ref: [PSR-4: Autoloader](https://www.php-fig.org/psr/psr-4/)
 
-?
+The CMS now follows the PSR-4 definitions.
 
 ## Does Joomla 4 have Container?
 
@@ -79,11 +79,11 @@ Ref: [PSR-4: Autoloader](https://www.php-fig.org/psr/psr-4/)
 
 ## Do `jimport` and `JLoader` work in Joomla 4?
 
-?
+Yes
 
 ## Can we use still use the current J classes and J helpers in Joomla 4? For instance, JText
 
-?
+Yes. Please, take into account that they will be removed on Joomla 5.
 
 ## What are the official reference extensions for Joomla 4?
 
@@ -92,7 +92,7 @@ Ref: [PSR-4: Autoloader](https://www.php-fig.org/psr/psr-4/)
 
 ## What is going to be deprecated in Joomla 5? 
 
-?
+Please, check the list of classes that will be deprecated in `libraries/classmap.php`.
 
 ## About the front-end development, what have changed? jQuery? Bootstrap?
 
