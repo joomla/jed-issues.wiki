@@ -18,6 +18,10 @@ Yes
 
 Joomla 3.10 and Joomla 4 will come with a compatibility layer to easy the transition to Joomla 4. The compatibility layer will be removed on Joomla 5.
 
+## Does Joomla 4 have a compatibility layer for Bootstrap 2.3?
+
+No. .... Are extensions encouraged to be Framework Agnostic?
+
 ## What is the Joomla 3.10 and the Update Checker?
 
 The Update Checker is an extension that will be included on Joomla 3.10 to confirm if the hosting and the installed extensions (uodate.xml) are compatible with Joomla 4.
