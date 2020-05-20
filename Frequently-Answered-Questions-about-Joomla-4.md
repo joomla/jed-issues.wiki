@@ -20,7 +20,15 @@ Joomla 3.10 and Joomla 4 will come with a compatibility layer to easy the transi
 
 ## Does Joomla 4 have a compatibility layer for Bootstrap 2.3?
 
-No. .... Are extensions encouraged to be Framework Agnostic?
+No. 
+
+## Are extensions encouraged to be Framework Agnostic?
+
+That would be ideal but supporting the core backend template and core frontend template should be a good start. As for the frontend, it would be similar to now.
+
+## Is it defined that Joomla 5 will come with Bootstrap 5?
+
+No. There are no plans about the Framework to be used in Joomla 5 yet.
 
 ## What is the Joomla 3.10 and the Update Checker?
 
