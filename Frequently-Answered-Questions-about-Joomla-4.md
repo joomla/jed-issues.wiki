@@ -4,9 +4,23 @@ This is the first draft of a Joomla 4 FAQ for extensions developers.
 
 This is the official reference of Potential backward compatibility issues in Joomla 4: https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4
 
-## What is Joomla 3.10 compatibility layer?
+## Is the namespacing of extensions mandatory or recommended on Joomla 4?
 
 ?
+
+## Can an extension without namespaces run on Joomla 4?
+
+?
+
+## What is Joomla 3.10 compatibility layer?
+
+Joomla 3.10 and Joomla 4 will come with a compatibility layer to easy the transition to Joomla 4. The compatibility layer will be removed on Joomla 5.
+
+## What is the Joomla 3.10 and the Update Checker?
+
+The Update Checker is an extension that will be included on Joomla 3.10 to confirm if the hosting and the installed extensions (uodate.xml) are compatible with Joomla 4.
+
+For more information: https://magazine.joomla.org/all-issues/may-2020/joomla-3-10-and-the-update-checker
 
 ## What is Joomla 4.0 CSP's?
 
