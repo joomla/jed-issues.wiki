@@ -4,6 +4,8 @@ This is the first draft of a Joomla 4 FAQ for extensions developers.
 
 This is the official reference of Potential backward compatibility issues in Joomla 4: https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4
 
+On top of the Potential backward compatibility issues, **the major change** is the new templates.
+
 ## Is the namespacing of extensions mandatory or recommended on Joomla 4?
 
 It is recommended.
