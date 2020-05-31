@@ -80,7 +80,7 @@ Yes
 
 ### Is Joomla 4 compatible with Composer and Packagist libraries?
 
-Yes, an extension can be developed with Composer libraries, using PSR0, PSR2 or PSR4. Take into account that name and versions collissions can occur between extensions, so techniques to avoid conflics must be implemened.
+Yes, an extension can be developed with Composer libraries, using PSR0, PSR2 or PSR4. Take into account that name and versions collisions can occur between extensions, so techniques to avoid conflicts must be implemened.
 
 ### What is going to be deprecated on Joomla 5?
 
