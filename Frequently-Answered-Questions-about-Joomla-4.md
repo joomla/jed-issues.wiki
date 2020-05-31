@@ -92,6 +92,14 @@ TDB
 
 ## About the extension development
 
+### Does Joomla 4 support MySQL 8 and prepared statements?
+
+Yes
+
+### Will Joomla 4 support PHP 8 at the end of 2020?
+
+Yes
+
 ### Is there a new recommended extension directory organization?
 
 Yes, this is the new extension organization:
