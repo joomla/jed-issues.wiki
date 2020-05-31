@@ -2,6 +2,8 @@
 
 This Joomla 4 FAQ for extensions developers is a draft, and we are still collecting the questions. TDB questions are "To Be Defined".
 
+This FAQ is coordinated by the JED Team here: https://github.com/joomla/jed-issues/wiki/Frequently-Answered-Questions-about-Joomla-4. Feel free to send us more questions or answers.
+
 **A huge Thank You to our volunteers!** This is the current **Joomla 4 Beta**: https://github.com/joomla/joomla-cms/releases/tag/4.0.0-beta
 
 ## Main Questions
