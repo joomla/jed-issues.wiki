@@ -16,6 +16,12 @@ After the release, the last version of Joomla 3.10.x will be supported for 2 yea
 
 The most up-to-date information regarding this timeline can be found in our [project roadmap](https://developer.joomla.org/roadmap.html).
 
+### Are the extensions for Joomla 3.10 going to work on Joomla 4?
+
+Joomla 4 is a major version; it is coming with new features, improvements and deprecations.
+
+Joomla 3.10 is going to be the final version in the 3.x line, and it is going to have a compatibility layer; so, it is the closest version to be ready for the change. The change implies that every part of the installation must be checked before the migration to avoid any surprise. **All extension developers must publish updated extensions for Joomla 4**.
+
 ### Which are the Potential backward compatibility issues in Joomla 4?
 
 This article is the official reference of Potential backward compatibility issues in Joomla 4: https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4
@@ -41,6 +47,10 @@ For more information: https://magazine.joomla.org/all-issues/may-2020/joomla-3-1
 No. All extensions must drop the use of Bootstrap 2.3 in the migration to Joomla 4.
 
 ## About the Front-end development
+
+### Are Page Builders compatible with Joomla 4?
+
+The Page Builders are regular extensions. So, each extension author must define how the page builder will support Joomla 4. In theory, the Page Builder could ease the transition between Joomla and Bootstrap versions. However, it is not clear yet if the page builder could migration via an automatic process or if the pages would have to be rebuilt.
 
 ### Are extensions encouraged to be Framework Agnostic?
 
