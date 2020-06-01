@@ -8,6 +8,14 @@ This FAQ is coordinated by the JED Team here: https://github.com/joomla/jed-issu
 
 ## Main Questions
 
+### When Joomla 4 is going be available? When do I have to migrate? 
+
+Joomla 4 stable is probably going to be released at the end of 2020. The Beta versions will help to test and plan the process. 
+
+After the release, the last version of Joomla 3.10.x will be supported for 2 years. Joomla 3.10 will be supported until 2023. So, you can adopt Joomla 4 between 2021 and 2023.
+
+The most up-to-date information regarding this timeline can be found in our [project roadmap](https://developer.joomla.org/roadmap.html).
+
 ### Which are the Potential backward compatibility issues in Joomla 4?
 
 This article is the official reference of Potential backward compatibility issues in Joomla 4: https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4
