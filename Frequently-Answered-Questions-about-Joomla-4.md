@@ -68,6 +68,33 @@ No. There are no plans about the Framework to be used in Joomla 5 yet.
 
 TBD
 
+## About the Database changes
+
+### Will Joomla be "NULL date defaults" going forward everywhere?
+
+Yes. This is what is defined in [Potential backward compatibility issues in Joomla 4](https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4).
+
+_**Strict mode has been enabled**. The following flags are now active by default in Joomla 4 and you may have to update your database queries accordingly. This will help us with future MySQL version upgrades and also aligns more closely with Postgres to enable easier compatibility with queries in both languages._
+
+```php
+'STRICT_TRANS_TABLES',
+'ERROR_FOR_DIVISION_BY_ZERO',
+'NO_AUTO_CREATE_USER',
+'NO_ENGINE_SUBSTITUTION',
+```
+
+### Will the Joomla 3 to Joomla 4 Updater convert all of the core tables to use "NULL date defaults"?
+
+Yes
+
+### Will older extensions that still use the "0000-00-00 date defaults" will break?
+
+Yes. The old extension will NOT work. The extension upgrade for Joomla 4 must convert the tables to NULL dates.
+
+### Will the Update Checker check all tables for invalid date defaults?
+
+No, the **Update Checker** checks the hosting support for Joomla 4 and the availability of extensions for Joomla 4. It will not check individually the tables, only the availability of extensions versions for Joomla 4. Indirectly, the result will be the same.
+
 ## About PHP Namespaces and Autoloaders
 
 ### Is the namespacing of extensions mandatory or recommended on Joomla 4?
