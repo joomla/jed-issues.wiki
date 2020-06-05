@@ -8,9 +8,9 @@ This FAQ is coordinated by the JED Team here: https://github.com/joomla/jed-issu
 
 ## Main Questions
 
-## Why should I migrate?
+## Where is the documentation for migrating from Joomla 3.10.x to Joomla 4?
 
-Undecided if you should migrate or not? After all, your site is running fine. Why rock the boat? Somehow you’ve heard/learned that you need to migrate to a newer life cycle or version and landed here. You’ve come to the right place: https://docs.joomla.org/Why_Migrate
+The Update Working Group is working on documentation as we speak. It's not ready yet. To get an idea of the process, it will be very similar to the migration process from 2.5 to 3.x. See [docs.joomla.org/Why_Migrate](http://docs.joomla.org/Why_Migrate) for details.
 
 ### When Joomla 4 is going be available? When do I have to migrate? 
 
