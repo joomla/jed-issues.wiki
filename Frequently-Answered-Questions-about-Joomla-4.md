@@ -85,11 +85,31 @@ _**Strict mode has been enabled**. The following flags are now active by default
 
 ### Will the Joomla 3 to Joomla 4 Updater convert all of the core tables to use "NULL date defaults"?
 
-Yes
+The Joomla 4 Updater will handle the change of "NULL date defaults" to the new schema. Please, note that the way of how NULL values are managed changes.
+
+These are the upcoming changes:
+
+1. The **0000-Null conversion**
+1. The **Null-Mandatory** field type conversion, fields that are null on J3 and now they are Mandatory.
+
+For instance, check the following table of field changes:
+
+J3 Table | J3 Field name | J3 Field type | => |J4 Table | J4 Field name | J4 Field type
+---------|----------|---------|---------|---------|---------|---------
+User | registerDate | datetime	No 0000-00-00 00:00:00 | => |User | registerDate | datetime			No	None
+User | lastvisitDate | datetime	No 0000-00-00 00:00:00 | => |User | lastvisitDate | datetime			Yes	NULL
+Content | created | datetime	No 0000-00-00 00:00:00 | => |Content | created | datetime			No	None
+Content | modified | datetime	No 0000-00-00 00:00:00 | => |User | registerDate | modified	datetime			No	None
+
+Please, check the following PR for the Weblinks extension: [Fix default value for datetime columns and make some nullable to adapt to CMS 4.0-dev and remove sqlsrv](https://github.com/joomla-extensions/weblinks/pull/416)
 
 ### Will older extensions that still use the "0000-00-00 date defaults" will break?
 
-Yes. The old extension will NOT work. The extension upgrade for Joomla 4 must convert the tables to NULL dates.
+It depends.
+
+The core upgrade is going to convert only the core tables, and the core upgrade isn't going to convert schema or content for tables which belong to 3rd-party extensions.
+
+The 3rd-party extension upgrade for Joomla 4 must convert the tables to NULL dates. The extensions might continue to work if they use the API for writing into core tables in the right way.
 
 ### Will the Update Checker check all tables for invalid date defaults?
 
