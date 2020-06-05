@@ -28,20 +28,24 @@ This article is the official reference of Potential backward compatibility issue
 
 On top of the Potential backward compatibility issues, **the biggest change** is the new templates based on Bootstrap 4 and other modern front-end tools.
 
-### What is Joomla 3.10 compatibility layer?
+### What is Joomla 3.10.x compatibility layer?
 
-Joomla 3.10 and Joomla 4 will come with a compatibility layer to easy the transition to Joomla 4. The compatibility layer will be removed on Joomla 5.
+Joomla 3.10.x and Joomla 4.x will come with a compatibility layer to ease the transition to Joomla 4. The compatibility layer will be removed in Joomla 5.
 
 For instance, the J-Classes are aliases to the new namespaced classes. `JRegistry` => `\Joomla\Registry\Registry`.
 
-### What is the Joomla 3.10 and the Update Checker?
+### What is the Joomla 3.10.x and the Update Checker?
 
 The **Update Checker** is an extension that will be included on Joomla 3.10 to confirm if:
 
-- The hosting meets the minimum requirements of Joomla 4, and
-- The installed extensions have versions compatible with Joomla 4.
+- The hosting meets the minimum requirements of Joomla 4.x, and
+- The installed extensions **that use the Update Server** have versions compatible with Joomla 4.
 
-For more information: https://magazine.joomla.org/all-issues/may-2020/joomla-3-10-and-the-update-checker
+For more information: 
+
+- https://magazine.joomla.org/all-issues/may-2020/joomla-3-10-and-the-update-checker
+- https://extensions.joomla.org/support/knowledgebase/submission-requirements/joomla-update-system-requirement/
+- https://docs.joomla.org/Help39:Extensions_Extension_Manager_Update
 
 ### Does Joomla 4 have a compatibility layer for Bootstrap 2.3?
 
