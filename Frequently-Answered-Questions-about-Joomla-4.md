@@ -36,9 +36,10 @@ For instance, the J-Classes are aliases to the new namespaced classes. `JRegistr
 
 ### What is the Joomla 3.10 and the Update Checker?
 
-The **Update Checker** is an extension that will be included on Joomla 3.10 to confirm if the hosting and the installed extensions (update.xml) are compatible with Joomla 4.
+The **Update Checker** is an extension that will be included on Joomla 3.10 to confirm if:
 
-The checker will verify the configuration of the hosting and the availability of the J4-compatible versions of the installed extensions.
+- The hosting meets the minimum requirements of Joomla 4, and
+- The installed extensions have versions compatible with Joomla 4.
 
 For more information: https://magazine.joomla.org/all-issues/may-2020/joomla-3-10-and-the-update-checker
 
