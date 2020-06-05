@@ -8,6 +8,12 @@ This FAQ is coordinated by the JED Team here: https://github.com/joomla/jed-issu
 
 ## Main Questions
 
+## Why should I migrate?
+
+Undecided if you should migrate or not? After all, your site is running fine. Why rock the boat? Somehow you’ve heard/learned that you need to migrate to a newer life cycle or version and landed here. You’ve come to the right place. This documentation is a funnel. At the bottom of each page there are up to two options to take you to the next step. Now, here are all the reasons to take the plunge to Joomla 3.x! First of all, you have to check which Version of Joomla! is running on your website.
+
+For more information: https://docs.joomla.org/Why_Migrate
+
 ### When Joomla 4 is going be available? When do I have to migrate? 
 
 Joomla 4 stable is probably going to be released at the end of 2020. The Beta versions will help to test and plan the process. 
