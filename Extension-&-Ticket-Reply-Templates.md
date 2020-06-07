@@ -743,3 +743,15 @@ These are the commands to investigate links and false positives:
 php -a
 print_r(get_headers('https://www.the-extension-domain.com/the-extension-page-link.html'));
 ```
+
+## Flagged reviews
+
+Hi,
+
+We have checked your case. If a review has been flagged as SPAM (ie a review submitted behind a proxy), then the review is not going to be published.
+
+We understand that you are sure that your customer has submitted this review. However, when a review is flagged, we usually receive the request to publish the review. Since we cannot make differences and decide which cases seem more spam-like than the others, or choose based on personal knowledge, we follow the rule that flagged reviews are not published.
+
+I hope this helps! Let us know if there is anything else we can do.
+
+Best Regards,
