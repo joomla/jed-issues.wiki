@@ -118,7 +118,7 @@ It depends.
 
 The core upgrade is going to convert only the core tables, and the core upgrade isn't going to convert schema or content for tables which belong to 3rd-party extensions.
 
-The 3rd-party extension upgrade for Joomla 4 must convert the tables to NULL dates. The extensions might continue to work if they use the API for writing into core tables in the right way.
+The 3rd-party extension upgrade for Joomla 4 can convert the tables to NULL dates. The extensions will continue to work if using the API for writing into core tables in the right way.
 
 ### Will the Update Checker check all tables for invalid date defaults?
 
