@@ -767,3 +767,16 @@ We understand that you are sure that your customer has submitted this review. Ho
 I hope this helps! Let us know if there is anything else we can do.
 
 Best Regards,
+
+## Commercial Dispute
+
+Hi, Thank you for your report.
+
+We manage the directory of extensions according to the Terms of Service. https://extensions.joomla.org/community/terms-of-service/
+
+The case that you reported is beyond the situations that we can control and we cannot apply any action to the listing. 
+
+Your report could be a commercial dispute, and you are free to pursue the purchase according to the frame of Consumer Rights of your transaction.
+
+Hope this helps! Let us know if there is anything else we can do.
+
