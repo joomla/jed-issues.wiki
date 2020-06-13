@@ -715,7 +715,7 @@ Since you are the author of the extension, the copyright owner, you can send a "
 
 Hope this helps! Let us know if there is anything else we can do.
 
-## Improper forks
+## Improper forks 1
 
 Hi,
 
@@ -726,6 +726,18 @@ If you plan to fork the original extension, you must follow the guidelines to cr
 https://extensions.joomla.org/support/knowledgebase/item/forked-extensions/
 
 Kind Regards
+
+## Improper Fork 2
+
+Hi,
+
+Your extension has been reported and we have confirmed that your extension is an improper fork.
+
+You can fork an open-source extension, but you must follow the guidelines to create a proper fork. For more information about Forked Extensions: https://extensions.joomla.org/support/knowledgebase/item/forked-extensions/
+
+Please, review the implementation to follow the rules. When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
+
+Best Regards
 
 ## Extension Quality Level
 
