@@ -780,3 +780,14 @@ Your report could be a commercial dispute, and you are free to pursue the purcha
 
 Hope this helps! Let us know if there is anything else we can do.
 
+## Copyright Violations
+
+Hi, Thanks for contacting us.
+
+We manage the directory according to the terms of service: https://extensions.joomla.org/community/terms-of-service/
+
+Following these terms, we publish and unpublish extensions according to the rules and guidelines that we can control within the Joomla ecosystem.
+
+The possible copyright violations are out of the area that we can control. Given two extensions, we cannot decide which is the legal owner of the copyright or the trademark. If you are the owner, we recommend seeking legal counselling to assert your rights. Once you confirm that your rights can be asserted in this case, please, contact us again to apply the ruling.
+
+Best Regards
