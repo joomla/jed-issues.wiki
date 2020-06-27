@@ -762,7 +762,7 @@ print_r(get_headers('https://www.the-extension-domain.com/the-extension-page-lin
 
 Hi,
 
-A Link is valid when the server answers with an HTML case.
+A Link is valid when the server answers with an HTML page (status code 20x or 30x).
 
 In your case, the site is answering:
 
