@@ -767,11 +767,26 @@ A Link is valid when the server answers with an HTML page (status code 20x or 30
 In your case, the site is answering:
 
 ```bash
-php > print_r(get_headers('https://www.livechatinc.com/?utm_source=virtuemart.net&utm_medium=referral&utm_campaign=joomla_listing'));
+php > print_r(get_headers('https://www.example.com/....'));
 Array
 (
     [0] => HTTP/1.0 403 Forbidden
 ```
+
+Best Regards
+
+## JED Checker Link - Invalid Link response / Server Fluke
+
+Hi,
+
+We confirmed that the links failed, the same links were working fine before and now they are working fine again. We think that it was probably a timeout.
+
+...
+
+
+We have extended the timeout to cover this case, and you shouldn't receive more notifications with the same links.
+
+Please, let us know if the notice persists in the following days.
 
 Best Regards
 
