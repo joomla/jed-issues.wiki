@@ -758,6 +758,23 @@ php -a
 print_r(get_headers('https://www.the-extension-domain.com/the-extension-page-link.html'));
 ```
 
+## JED Checker Link - Invalid Link response
+
+Hi,
+
+A Link is valid when the server answers with an HTML case.
+
+In your case, the site is answering:
+
+```bash
+php > print_r(get_headers('https://www.livechatinc.com/?utm_source=virtuemart.net&utm_medium=referral&utm_campaign=joomla_listing'));
+Array
+(
+    [0] => HTTP/1.0 403 Forbidden
+```
+
+Best Regards
+
 ## Flagged reviews
 
 Hi,
