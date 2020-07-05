@@ -66,7 +66,7 @@ When you’ve finished your changes, please open a ticket under “New Listing S
 
 Kind Regards
 
-### Use of the Word Joomla! 
+### Use of the Word Joomla!
 
 Hi,
 
@@ -85,13 +85,13 @@ Kind Regards
 ### Naming of Plugins
 
 Hi,
- 
+
 The install name of your plugin does not comply with the JED naming conventions - plugins should have a name in the form “{Type} - {Extension Name}”. Please make the necessary amendments to your XML or language files.
 
 When you’ve finished your changes and have uploaded an amended zip file to your listing, please open a ticket under “New Listing Support” and ask for it to be rechecked.
- 
+
 Kind Regards
- 
+
 
 
 ## JED Checker Issues
@@ -191,7 +191,7 @@ Hi,
 Please update the download link so that it goes directly to the page with the download or the ZIP file.
 
 - A list of extensions is not allowed.
-- The download button must be the first button of the page. 
+- The download button must be the first button of the page.
 - No other buttons with paid offers can appear before the download button.
 
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
@@ -220,7 +220,7 @@ Kind Regards
 
 Hi,
 
-Your extension contains technology that is not in line with the JED TOS. 
+Your extension contains technology that is not in line with the JED TOS.
 
 Extensions listed on the JED are not permitted to promote and facilitate the inclusion of code that would facilitate using the CPU resources of unaware site visitors.
 
@@ -349,7 +349,7 @@ Kind Regards
 
 ## Redirection to Support ticketing system
 
-Customer support is provided through our ticketing system. https://extensions.joomla.org/support/support-tickets/. 
+Customer support is provided through our ticketing system. https://extensions.joomla.org/support/support-tickets/.
 
 Please, open a new issue describing your problem in detail. The support team will be glad to help you.
 
@@ -588,13 +588,13 @@ Kind Regards
 
 Hi,
 
-The extension promotes a paid extension. It is incompatible with the JED Terms of Service and/or the GPL License. 
+The extension promotes a paid extension. It is incompatible with the JED Terms of Service and/or the GPL License.
 
-The listing owner has intentionally provided "promotional information" for a version of the extension that is not compliant with the JED Terms of Service. This is considered a "Prohibited Marketing Tactic". 
+The listing owner has intentionally provided "promotional information" for a version of the extension that is not compliant with the JED Terms of Service. This is considered a "Prohibited Marketing Tactic".
 
 Additionally, the JED listing may be for an approved version, but the developer attempts to mislead the end-users into downloading/purchasing an encrypted or non-compliant version or attempts to charge for a non-commercial version.
 
-This error code is usually given to free listings that promote features/functions that are only available in paid versions. It is also given for using the JED to advertise 'sales' and/or request reviews from your listing description. 
+This error code is usually given to free listings that promote features/functions that are only available in paid versions. It is also given for using the JED to advertise 'sales' and/or request reviews from your listing description.
 
 As an additional note, any listing that links to a site that includes non-GPL Joomla extensions will not be published and/or de-listed.
 
@@ -632,7 +632,7 @@ Hi,
 
 We have received a trademark complaint from xxxxx. The extension is utilizing xxxxx USPTO registered mark.
 
-xxxxx has not given yyyyy express permission to utilize our marks. yyyyy is not affiliated with or endorsed by xxxxx. 
+xxxxx has not given yyyyy express permission to utilize our marks. yyyyy is not affiliated with or endorsed by xxxxx.
 
 We are answering the request effectively immediately removing xxxxx marks, and unpublishing the extension.
 
@@ -667,7 +667,7 @@ Best Regards,
 
 ## Unpublished Reviews
 
-These GitHub issues are used to report system issues. We don't discuss here specific cases. 
+These GitHub issues are used to report system issues. We don't discuss here specific cases.
 
 If you submitted a review, and it was flagged, then it is removed and you can't submit a new review.
 
@@ -721,7 +721,7 @@ Hope this helps! Let us know if there is anything else we can do.
 
 Hi,
 
-You are trying to submit "xxxxx" (a well-known extension) as "yyyy". 
+You are trying to submit "xxxxx" (a well-known extension) as "yyyy".
 
 If you plan to fork the original extension, you must follow the guidelines to create a proper fork. For more information about Forked Extensions:
 
@@ -749,47 +749,6 @@ The extension description does not provide a minimum level of details of what it
 
 Please, submit a full description of the extension and the associated website. You can check other approved extensions as a guideline.
 
-## JED Checker Link Test
-
-These are the commands to investigate links and false positives:
-
-```bash
-php -a
-print_r(get_headers('https://www.the-extension-domain.com/the-extension-page-link.html'));
-```
-
-## JED Checker Link - Invalid Link response
-
-Hi,
-
-A Link is valid when the server answers with an HTML page (status code 20x or 30x).
-
-In your case, the site is answering:
-
-```bash
-php > print_r(get_headers('https://www.example.com/....'));
-Array
-(
-    [0] => HTTP/1.0 403 Forbidden
-```
-
-Best Regards
-
-## JED Checker Link - Invalid Link response / Server Fluke
-
-Hi,
-
-We confirmed that the links failed, the same links were working fine before and now they are working fine again. We think that it was probably a timeout.
-
-...
-
-
-We have extended the timeout to cover this case, and you shouldn't receive more notifications with the same links.
-
-Please, let us know if the notice persists in the following days.
-
-Best Regards
-
 ## Flagged reviews
 
 Hi,
@@ -808,7 +767,7 @@ Hi, Thank you for your report.
 
 We manage the directory of extensions according to the Terms of Service. https://extensions.joomla.org/community/terms-of-service/
 
-The case that you reported is beyond the situations that we can control and we cannot apply any action to the listing. 
+The case that you reported is beyond the situations that we can control and we cannot apply any action to the listing.
 
 Your report could be a commercial dispute, and you are free to pursue the purchase according to the frame of Consumer Rights of your transaction.
 
@@ -823,5 +782,58 @@ We manage the directory according to the terms of service: https://extensions.jo
 Following these terms, we publish and unpublish extensions according to the rules and guidelines that we can control within the Joomla ecosystem.
 
 The possible copyright violations are out of the area that we can control. Given two extensions, we cannot decide which is the legal owner of the copyright or the trademark. If you are the owner, we recommend seeking legal counselling to assert your rights. Once you confirm that your rights can be asserted in this case, please, contact us again to apply the ruling.
+
+Best Regards
+
+## JED Link Checker Test
+
+### Sample Command to Investigate
+
+These are the commands to investigate links and false positives:
+
+```bash
+php -a
+print_r(get_headers('https://www.the-extension-domain.com/the-extension-page-link.html'));
+```
+
+### Invalid Link response
+
+Hi,
+
+A Link is valid when the server answers with an HTML page (status code 20x or 30x).
+
+In your case, the site is answering:
+
+```bash
+php > print_r(get_headers('https://www.example.com/....'));
+Array
+(
+    [0] => HTTP/1.0 403 Forbidden
+```
+
+Best Regards
+
+### Invalid Link response / Server Fluke
+
+Hi,
+
+We confirmed that the links failed, the same links were working fine before and now they are working fine again. We think that it was probably a timeout.
+
+...
+
+
+We have extended the timeout to cover this case, and you shouldn't receive more notifications with the same links.
+
+Please, let us know if the notice persists in the following days.
+
+Best Regards
+
+### Whitelist request of JED Link Checker
+
+Hi,
+
+The Link Checker runs from the server https://extensions.joomla.org/ (72.29.124.148) and it can be identified by the User Agent "Joomla-JED-LinkChecker".
+
+Hope this helps! Let us know if there is anything else we can do.
 
 Best Regards
