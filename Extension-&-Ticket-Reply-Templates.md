@@ -832,7 +832,7 @@ Best Regards
 
 Hi,
 
-The Link Checker runs from the server https://extensions.joomla.org/ (72.29.124.148) and it can be identified by the User Agent "Joomla-JED-LinkChecker".
+The Link Checker runs from the server https://extensions.joomla.org/ (72.29.124.148 - 72-29-124-148.static.directrouter.com) and it can be identified by the User Agent "Joomla-JED-LinkChecker".
 
 Hope this helps! Let us know if there is anything else we can do.
 
