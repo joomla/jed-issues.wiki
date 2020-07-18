@@ -80,6 +80,15 @@ When you’ve finished your changes, please open a ticket under “New Listing S
 
 Kind Regards
 
+### Use of Joomla trademark
+
+Hi,
+
+If you wish to use the word Joomla! in any form, please see the following links for more information https://tm.joomla.org/joomla-name-and-logo-use and https://tm.joomla.org/trademark. You can submit your request via the Trademark Contact Center link. If your request is approved, you must inform the JED of the decision.
+
+When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
+
+Kind Regards
 
 
 ### Naming of Plugins
