@@ -84,6 +84,10 @@ Kind Regards
 
 Hi,
 
+The domain name used in the site of your extension doesn’t comply with the Joomla trademark policy. The list of approved domains is public and it can be checked here: https://tm.joomla.org/approved-domains.html
+
+Your domain www......joomla.....com is not approved.
+
 If you wish to use the word Joomla! in any form, please see the following links for more information https://tm.joomla.org/joomla-name-and-logo-use.html and https://tm.joomla.org/trademark. You can submit your request via the Trademark Contact Center link. If your request is approved, you must inform the JED of the decision. This is the current list of approved uses: https://tm.joomla.org/approved-domains.html
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
