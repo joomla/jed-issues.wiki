@@ -850,3 +850,11 @@ The Link Checker runs from the server https://extensions.joomla.org/ (72.29.124.
 Hope this helps! Let us know if there is anything else we can do.
 
 Best Regards
+
+### The use of URL shorteners is not allowed on JED
+
+Hi,
+
+The use of URL shorteners is not allowed on JED
+
+Best Regards
