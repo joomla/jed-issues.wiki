@@ -272,8 +272,6 @@ Overall, the whole process takes time. Additionally, we answer support tickets f
 
 Finally, in order for us to better assist you, please do not submit multiple tickets per issue. Duplicate requests will slow down response time and may delay resolution. We recommend that you do not update tickets unless it is absolutely necessary. Updated tickets are automatically sent to the end of the processing queue.
 
-,
-
 REF: Submission Error Codes
 https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
 
@@ -290,8 +288,6 @@ We start the process with a simple name check (where many developers fail to nam
 Overall, the whole process takes time. In order to better assist you, please do not submit multiple tickets per issue. Duplicate requests will slow down response time and may delay resolution. We recommend that you do not update tickets unless it is absolutely necessary. Updated tickets are automatically sent to the end of the processing queue.
 
 This ticket has been moved to New Listing Support. If this ticket is duplicated, please, close it.
-
-,
 
 REF: Submission Error Codes
 https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
@@ -334,8 +330,6 @@ Thanks for contacting us!
 
 You have an unpublished extension. You have to solve the issue with that extension before submitting a new extension.
 
-,
-
 ### JED - Unpublished - VEL
 
  Thank you for contacting us.
@@ -371,8 +365,6 @@ Thank you for reporting!
 You have an unpublished extension in your profile.
 
 You must resolve the status of this extension before submitting new extensions.
-
-,
 
 ### JED - Removed from profile
 
@@ -436,8 +428,6 @@ When you've finished your changes, please open a ticket under “New Listing Sup
 
 Please, check this slide about how the review score is calculated: https://docs.google.com/presentation/d/1YTUvhYEK-bxoEE5-vJsjv06kZAvhpsAjSRmsY2w9GkU/edit#slide=id.g21ec0048aa_0_8
 
-,
-
 ## Trademark Usage
 
 Your domain is utilizing the Joomla USPTO-registered trademark.
@@ -473,8 +463,6 @@ If you no longer want to develop these extensions, you can ask for removal.
 The extension promotes Web Browser Mining. Your extension contains technology that is not in line with the JED Terms of Service.
 
 The extensions listed on the JED are not permitted to promote and facilitate the inclusion of JavaScript code that would mine cryptocurrency using the CPU resources of unaware site visitors.
-
-,
 
 ## Unpublished Reviews
 
@@ -551,8 +539,6 @@ We have checked your case. If a review has been flagged as SPAM (ie a review sub
 We understand that you are sure that your customer has submitted this review. However, when a review is flagged, we usually receive the request to publish the review. Since we cannot make differences and decide which cases seem more spam-like than the others, or choose based on personal knowledge, we follow the rule that flagged reviews are not published.
 
 I hope this helps! Let us know if there is anything else we can do.
-
-,
 
 ## Commercial Dispute
 
