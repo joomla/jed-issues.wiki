@@ -598,7 +598,14 @@ Please, let us know if the notice persists in the following days.
 
 ### Whitelist request of JED Link Checker
 
+If the links are working fine, it could be a temporary issue.
+
+If the problem persists, please, check if your firewall solution is blocking the Link Checker.
+
+
 The Link Checker runs from the server https://extensions.joomla.org/ (72.29.124.148 - joomla-extensions.directrouter.com) and it can be identified by the User Agent "Joomla-JED-LinkChecker".
+
+Please, try to whitelist the agent or the IP on your firewall solution.
 
 Hope this helps! Let us know if there is anything else we can do.
 
