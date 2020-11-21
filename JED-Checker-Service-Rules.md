@@ -94,7 +94,11 @@ For more information about the errors: https://extensions.joomla.org/support/kno
 
 PHP stable, PHP 7.2 or superior
 
+[Potential backward compatibility issues in Joomla 4](https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4)
+
 ## Mobile Optimizations
+
+PageSpeed API / Lighthouse on an external demo site?
 
 ## Translations
 
