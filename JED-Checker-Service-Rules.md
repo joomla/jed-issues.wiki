@@ -1,5 +1,5 @@
 
-ARCHIVED - MOVED TO https://github.com/joomla-projects/jed-extensions-checker-ci - ARCHIVED - 
+# ARCHIVED - MOVED TO https://github.com/joomla-projects/jed-extensions-checker-ci - ARCHIVED - 
 
 
 The following rules are the next planned iteration of the JED Checker.
