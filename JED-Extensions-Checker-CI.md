@@ -1,3 +1,4 @@
+# ARCHIVED - MOVED TO https://github.com/joomla-projects/jed-extensions-checker-ci - ARCHIVED - 
 
 ## JED Checker - The Joomla Extension
 
