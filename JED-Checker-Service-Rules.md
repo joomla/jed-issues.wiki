@@ -102,6 +102,9 @@ PageSpeed API / Lighthouse on an external demo site?
 
 ## Translations
 
+- English translation
+- Points for each translation
+
 ## Licenses
 
 - Allow any OSI-approved license: Open Source Licenses https://opensource.org/licenses
