@@ -1,4 +1,7 @@
 
+ARCHIVED - MOVED TO https://github.com/joomla-projects/jed-extensions-checker-ci - ARCHIVED - 
+
+
 The following rules are the next planned iteration of the JED Checker.
 
 [JED Checker](http://extensions.joomla.org/extension/jedchecker) is the current extension to control Joomla extensions. To revamp how the community and the JED directory to control and to manage the published extensions the following rules are going to be implemented in the upcoming JED Checker Service or [JED Extensions Checker CI](https://github.com/joomla/jed-issues/wiki/JED-Extensions-Checker-CI) service.
