@@ -73,7 +73,7 @@ When you’ve finished your changes and have uploaded an amended zip file to you
 
 ### Update Server Requirement
 
-Extensions uploaded to JED after 10th January 2017 are required to implement the Joomla! Update System as detailed in this documentation page: https://extensions.joomla.org/support/knowledgebase/item/joomla-update-system-requirement
+Extensions uploaded to JED after 10th January 2017 are required to implement the Joomla! Update System as detailed in this documentation page: https://extensions.joomla.org/support/knowledgebase/submission-requirements/joomla-update-system-requirement/
 
 Please make the necessary changes to your extension and upload an amended zip file to your listing. Also, please ensure that you have checked the ‘Joomla! Update System’ checkbox on the edit page of your listing.
 
