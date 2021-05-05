@@ -14,7 +14,7 @@ In the Info Tab:
 
 1. Check that the title _doesn't include any words that are not permitted_. Examples include:
 
-- Joomla (only permitted in the form “{Extension Name} for Joomla”, unless explicit permission has been granted by Open Source Matters via the Joomla! Trademark & Licensing Working Group)
+- Joomla (only permitted in the form “{Extension Name} for Joomla”, unless Open Source Matters have granted explicit permission via the Joomla! Trademark & Licensing Working Group)
 - Component
 - Module (or mod_)
 - Plugin
@@ -38,8 +38,9 @@ In the Info Tab:
 
 ### Check that the download link goes directly to the download
 
-Check that the download link goes directly to the download or a page on the developer’s website with the download or add to cart button (it should not link to a list of extensions)
-Select the ‘Requires Registration to Download’ option if the extension is listed as free and the download cannot be started without registering an account
+- Check that the download link goes directly to the download or a page on the developer’s website with the download or add to cart button (it should not link to a list of extensions)
+- Select the ‘Requires Registration to Download’ option if the extension is listed as free and the download cannot be started without registering an account
+- Check that there is no other buttons or links before the link to download/purchase.
 
 ## Check that an appropriate category has been selected
 
@@ -63,7 +64,8 @@ Check that both of the Download Type boxes are the same (i.e. both free, or both
 If the extension is listed as Free:
 
 * Check that the developer’s website doesn’t have any ‘Pricing’ or ‘Subscription’ pages (often found with chat extensions). If an extension requires payment to function, it must be listed as Paid.
-A ‘tweet to download’ button or similar is classed as a payment
+- A ‘tweet to download’ button or similar is classified as a payment
+- Check that if it is an online service, it has at least a free tier. Free trials are considered Paid extensions.
 
 If the extension is listed as Paid:
 
@@ -71,7 +73,7 @@ If the extension is listed as Paid:
 
 ## JED Checker Review
 
-It’s recommended to use the latest version of the JED Checker on a test environment. You can download the latest release of JED Checker here: http://extensions.joomla.org/extension/jedchecker 
+It’s recommended to use the latest version of the JED Checker in a test environment. You can download the latest release of JED Checker here: http://extensions.joomla.org/extension/jedchecker 
 
 Download the extension using the blue Download button at the bottom of the Info Tab
 
@@ -82,11 +84,11 @@ Download the extension using the blue Download button at the bottom of the Info 
 ### Known Exceptions
 
 1. "Rule encoding - Base64 or other types of encoding in the files" warnings on Controllers, OK. Otherwise, check the code.
-2. "Rule PH2", warnings on 3rd party Libraries are OK. Take into account that sometimes extensions include 3rd party libraries (err code PH2), these cases are false positives and do not have the obligation to have J_EXEC.
+2. "Rule PH2", warnings on 3rd party Libraries are OK. Take into account that sometimes extensions include 3rd party libraries (err code PH2); these cases are false positives and do not have an obligation to have J_EXEC.
 
 ## Extension Manifest Manual Checkup
 
-* Check that the install name matches the listing name exactly (you will need to find the XML file, or en-GB ini file to find the value of any language strings)
+* Check that the install name matches the listing name exactly (you will need to find the XML file or en-GB in the file to find the value of any language strings)
 * A plugin install name must have the form: “{Type} - {Extension Name}”
 * An extension-specific extension install name should have the form: “{Extension Name} for {Parent Extension}”
 
