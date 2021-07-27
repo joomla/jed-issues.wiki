@@ -98,7 +98,7 @@ When you've finished your changes, please upload an amended zip file to your lis
 
 ### Zip File Not Found
 
-The zip file of your extension has not uploaded correctly (or there is a problem in the zip file); please re-upload it to this listing.
+The zip file of your extension has not been uploaded correctly (or there is a problem in the zip file); please re-upload it to this listing.
 
 When you've done this, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
