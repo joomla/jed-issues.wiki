@@ -129,14 +129,14 @@ Please remove all occurrences of these files/folders and upload an amended zip f
 Please update the download link so that it goes directly to the page with the download or the ZIP file.
 
 - A list of extensions is not allowed.
-- The download button must be the first button of the page.
+- The download button must be the first button on the page.
 - No other buttons with paid offers can appear before the download button.
 
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 ## Download Link in the Extension Page
 
-The download link is not included in the extension page.
+The download link is not included on the extension page.
 
 Please update the extension page so that it shows the download or the zip file.
 
@@ -240,7 +240,7 @@ Please, if you have found a system issue, report it here: https://github.com/joo
 
 ## Misdirected Support Request - Reported Reviews
 
-This support category of our ticketing system is not oriented to answer about review issues.
+This support category of our ticketing system is not oriented to answer review issues.
 
 Please open a ticket under “Reported Reviews” and include the details of your case.
 
@@ -422,7 +422,7 @@ As an additional note, any listing that links to a site that includes non-GPL Jo
 
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
-## JED - Score algo
+## JED - Score Algorithm
 
  Thanks for reaching out!
 
