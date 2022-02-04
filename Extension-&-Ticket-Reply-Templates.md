@@ -5,7 +5,7 @@ Your extension has been flagged with [XXX] errors. Please correct these issues a
 When you've finished your changes, please open a ticket under “New Listing Support” and ask for your extension to be rechecked.
 
 REF: Submission Error Codes
-https://extensions.joomla.org/support/knowledgebase/item/submission-error-codes/
+https://extensions.joomla.org/support/knowledgebase/error-codes/submission-error-codes/
 
 ## Install Name Doesn’t Match Listing Name
 
