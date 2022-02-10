@@ -27,7 +27,7 @@ When you've finished your changes, please upload an amended zip file to your lis
 
 The name of your extension doesn’t comply with the JED naming conventions - an extension name cannot include the reserved words “plugin”.
 
-Please refer to the JED Naming Conventions: http://extensions.joomla.org/support/knowledgebase/item/extension-names and choose a compliant name for your listing. This new name needs to be reflected in your extension files, specifically in the XML and language files.
+Please refer to the JED Naming Conventions: https://extensions.joomla.org/support/knowledgebase/for-jed-developers/extension-names and choose a compliant name for your listing. This new name needs to be reflected in your extension files, specifically in the XML and language files.
 
 When you’ve finished your changes, please open a ticket under “New Listing Support” and include the new name for your listing. A member of the team will then update the listing name to match the install name of your extension.
 
@@ -37,7 +37,7 @@ The name of your extension doesn’t comply with the JED naming conventions - ex
 
 In your case, it must be "xxx yyyy for zzzz".
 
-Please refer to the JED Naming Conventions: http://extensions.joomla.org/support/knowledgebase/item/extension-names and choose a compliant name for your listing. This new name needs to be reflected in your extension files, specifically in the XML and language files.
+Please refer to the JED Naming Conventions: https://extensions.joomla.org/support/knowledgebase/for-jed-developers/extension-names and choose a compliant name for your listing. This new name needs to be reflected in your extension files, specifically in the XML and language files.
 
 Also, please double-check that you have checked the checkbox titled ‘Ext. Specific Addon - Specific add-on that requires another ext. to operate’ and that you have selected the parent extension from the drop-down found in the ‘Info’ tab on the extension management page.
 
@@ -47,7 +47,7 @@ When you’ve finished your changes, please open a ticket under “New Listing S
 
 The name of your extension doesn’t comply with the JED naming conventions - an extension name cannot include the word Joomla! unless in the form “{Extension Name} for Joomla”.
 
-Please refer to the JED Naming Conventions: http://extensions.joomla.org/support/knowledgebase/item/extension-names and choose a compliant name for your listing. This new name needs to be reflected in your extension files, specifically in the XML and language files.
+Please refer to the JED Naming Conventions: https://extensions.joomla.org/support/knowledgebase/for-jed-developers/extension-names and choose a compliant name for your listing. This new name needs to be reflected in your extension files, specifically in the XML and language files.
 
 Alternatively, if you wish to use the word Joomla! in any other form, please see the following links for more information https://tm.joomla.org/joomla-name-and-logo-use.html and https://tm.joomla.org/trademark. You can submit your request via the Trademark Contact Center link. If your request is approved, you must inform the JED of the decision.
 
